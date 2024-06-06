@@ -10,6 +10,9 @@ The gods and their realms are heavily WIP, everything you read here may well be 
 
 ---
 ## Ades, God of the Stars
+Also known as:
+- Lord of the Cosmos
+
 Realms: 
 - magic
 - death/beyond
