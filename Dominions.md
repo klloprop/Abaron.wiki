@@ -1,3 +1,6 @@
 This section will hold all major (and otherwise important) Dominions.
 
-* The [Starwielder](Dominions/Starwielder) dominion is a powerful group that governs the academies and magics. This is the leading dominion in the investigation of the [leyline shift](Magic/Leyline Shift) and the [storms](Storms) that resulted from that shift.
+--- 
+## Starwielder
+
+The Starwielder Dominion is focused on the study of magic and is the governing body of the academies. Their influence over magical laws and magic itself within these lands in unparalleled.
