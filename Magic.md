@@ -15,8 +15,10 @@ The event that started the age of "Receding Magic" (It is sometimes called this,
 
 As a result of this magic grew weaker and casting became more cumbersome and exhausting. People could no longer rely on magic alone to manage their daily lives.
 
+From a gameplay perspective you can think of this that basically everybody had like 2 or three times more spellslots than we have right now according to the ruleset. Before the leylineshift a level 20 wizard could maybe go around and have 3 or more level 9 spellslots available while now you have 1 max.
+
 ___
 ## Gifted
-The "gifted" are those that are born with a special aptitude for magic and are those that can yield magic of higher power. These individuals are recruited by the [Academies](Academies.md) and tought control over magic there. 
+The "gifted" are those that are born with a special aptitude for magic and are those that can yield magic of higher power. These individuals are recruited by the Academies and tought control over magic there. 
 
 **_Secrets reside here._**
