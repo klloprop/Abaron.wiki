@@ -1,3 +1,0 @@
-The event that started the age of "Receding Magic" (It is sometimes called this, scholars and farmers, students and traders all use different language for this) is undeniably the leyline shift. The magic stopped flowing as freely through the lands and the places of magical potency shifted, if not vanished all together. 
-
-As a result of this magic grew weaker and casting became more cumbersome and exhausting. People could no longer rely on magic alone to manage their daily lives.
