@@ -8,6 +8,8 @@ Each calling in a 5 minute interval corresponds to a level of storm.
 
 ***
 
+## Level of Storms
+
 **Level 1 Storms**
 
 The storm poses threat to life and property, all objects should be secured and citizen should seek shelter. Moderate risk off death if outside during storm. Storms of this strenght can uproot trees and damage buildings.
@@ -25,8 +27,8 @@ The storm poses extreme threat to life and property. Citizen are advised to imme
 There are no recommendations for the event of a level 4 storm.
 
 ***
-
-Until our adventure starts only level 1 and 2 storms have ravaged the lands.
+## History and Study
+At the start of our adventure only level 1 and 2 storms have been recorded.
 
 It is unclear if there is an origin to these storm or why their power seems to be growing. There is fierce debate about the magicality of storms and their potential antimagical properties. The study of such events proves difficult to this day. 
 
