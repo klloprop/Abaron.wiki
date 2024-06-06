@@ -24,6 +24,8 @@ The storm poses extreme threat to life and property. Citizen are advised to imme
 
 There are no recommendations for the event of a level 4 storm.
 
+***
+
 Until our adventure starts only level 1 and 2 storms have ravaged the lands.
 
 It is unclear if there is an origin to these storm or why their power seems to be growing. There is fierce debate about the magicality of storms and their potential antimagical properties. The study of such events proves difficult to this day. 
