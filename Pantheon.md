@@ -17,7 +17,7 @@ The gods and their realms are heavily WIP, everything you read here may well be 
 Also known as:
 - Lord of the Cosmos
 
-Realms: 
+Aspects: 
 - magic
 - death/beyond
 - mystery
@@ -29,7 +29,7 @@ Realms:
 
 ___
 ## Urmis, God of the Wild
-Realms:
+Aspects:
 - life
 - nature
 - justice
@@ -41,7 +41,7 @@ Realms:
 ## Nocros, God of the Deep
 The third primordial god.
 
-Realms:
+Aspects:
 - burial
 - darkness
 - caves
@@ -52,7 +52,7 @@ Realms:
 ## Thundall, God of the Storm
 A very new and upcoming god, but gaining followers and importance rapidly.
 Some theorize that Thundall is an aspect of Urmis.
-Realms
+Aspects:
 - Storm
 - Decay
 - Water/Ocean
@@ -61,7 +61,7 @@ Realms
 ___
 ## Taeyar, God of Machines
 Another very new god, quickly gaining popularity.
-Realms:
+Aspects:
 - Metal
 - Machines
 - Steam(-punk)
