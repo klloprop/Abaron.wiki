@@ -19,6 +19,7 @@ While Wizards, Bards, Sorcerers and Druids (etc.) call upon the magic in the wor
 This magic is called primordial magic. 
 
 The gods and their realms are heavily WIP, everything you read here may well be changed until the start of the campaign. If you wanna settle on a something for your character please contact me. 
+
 **NOTE**: This is what i think is cool, if you want to do something different with gods for your story/character please please let me know so we can make it work for everybody.
 
 ---
@@ -39,6 +40,7 @@ Domains:
 ### Taeyar, God of Machines
 Another very new god, quickly gaining popularity.
 Taeyar is likely an aspect of Ades.
+
 Domains:
 - Metal
 - Machines
