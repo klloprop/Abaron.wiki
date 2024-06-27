@@ -18,6 +18,19 @@ The lower classes are struggling, but are starting to band together. Some search
 
 As this mechanical revolution is just starting and great change is indeed upon the world, we turn to a select few, members of various circles, that all have received an invitation from a prestigious members of one of the leading Dominions. 
 
+## The Structure of the World
+### Cosmos
+The cosmos is the domain of Ades, the primordial God of Stars. The cosmos holds endless vastness and the unfathomable secrets of stars and the dark spaces in between.
+### Sky
+The sky is the shared domain of Ades and Urmis. The sky holds the clouds, thunder and lightning and much more.
+### Surface
+The surface is the domain of Urmis, the primordial God of the Wild. Often the sun is also attributed to Urmis, even though the star falls into the domain of Ades. The surface holds most of the life of Abaron. 
+### Underground
+Underneath the surface caves expand deep into the earth. The underground is the shared domain of Urmis and Nocros. Some civilizations settle here, some cities are hard to reach due to the nature of the tunnels. 
+### Hells
+If you venture deep deep in the underground far beneath the last civilization centers you will find the hells, where lava runs freely and devils roam. This is the domain of Nocros, the primordial God of the Deep.
+### Abyss
+Even further below the hells, if one dares to venture further they will stumble upon the abyss. Eldritch endless depths, but with the knowledge that there has to be an end to these caves. This is the domain of Nocros, the primordial God of the Deep. Demons reside here. 
 
 ## Session 1 - opening
 You all have been invited to attend a "mind-opening" speech in a small village located on the southern coast.
