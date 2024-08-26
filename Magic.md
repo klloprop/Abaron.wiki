@@ -24,4 +24,6 @@ ___
 ## Gifted
 The "gifted" are those that are born with a special aptitude for magic and are those that can yield magic of higher power. These individuals are recruited by the Academies and tought control over magic there. 
 
+There are reasons to believe that the this program is built on a lie. 
+
 **_Secrets reside here._**
