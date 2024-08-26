@@ -1,4 +1,4 @@
-This is a very abbreviatedversion of events that happen in each session, to look back on.
+This is a very abbreviated version of events that happen in each session, to look back on.
 
 ## Session 1
 Our heroes arrived in Narthwith for various reasons, just as a speech by the whistleblower by the tabaxi Mask was starting. Learning disturbing secrets about the dominions, some of which may be very personal to our heroes. The speech was cut short by bursting wood and screams, automatons emerged and attempted to kill all present. 
