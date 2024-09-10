@@ -15,7 +15,17 @@ A city in the Penumbra (underground area) of Abaron.
 _**The shadows hold secrets here.**_
 
 ## Red Forest
-Just how did this place earn its name?
+A place of supersized trees with the namegiving red leaves.
+
+## Oakheart
+A sizable town build underneath a giant tree. Once this tree was tended to by many many fey.
+Now with the leyline shift and some of the fey leaving the tree doesnt stand as strong as it used to.
+The giant namegiving oaks canopy covers most of the now inhabited area of Oakheart with many houses on the outside being damaged by the storms and mostly being abandoned. 
+The tree is mostly dead with a few leaves still sprouting bright red, some fey and keepers are still tending to the tree. 
+The tree itself is hollow and its bark is marked by the tendrils of the lightning hitting the tree. The bark has mostly been turned to stone.
+
+Oakheart is loctated in the red forest.
+
 
 ## Narthwith
 Narthwith is a village of aritsans, weavers, blacksmiths, herbalists and alchemists.
