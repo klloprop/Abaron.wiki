@@ -1,7 +1,7 @@
 ## Raphia-The-Capital
 Raphia is the captial of these lands.
 
-Ornate Metal towers rise far into the sky, iron particles can be found even in the surroundings of Raphia from its Furnaces and construction sites.
+Ornate Metal towers rise far into the sky, iron particles can be found even in the surroundings of Raphia from its many furnaces and construction sites.
 
 You have learned that so called Iron Storms occur here.
 
