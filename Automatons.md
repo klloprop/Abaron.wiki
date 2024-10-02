@@ -8,9 +8,10 @@ While prototypes have been in circulation, testing and use for a number of years
 
 Part of the first Generation line are:
 - Servant class (simple humanoid bots with 2 arms, rather uncoordinated and very limited mobility and task complexity)
-- Carrier class (simple 4 legged platforms that can carry heavy object autonomously between building sites or in warehouses)
+- Carrier class (simple 4 legged platforms that can carry heavy object autonomously between building sites or in warehouses) aka Platforms
+- Centipede class worker (12 legged bot equipped with a carrying platform and saws and mandibles)
 
-Currently in development are larger specialized automatons called "Hands" these are bipedal bots without hands, as their feet also serve as hands. This platform is build to be adapted to any kind of terrain and task, even tracked variants are being tested, but the prototypes are expensive and not widely available. 
+Currently in development are larger specialized automatons called "Hands" these are bipedal bots. This platform is build to be adapted to any kind of terrain and task, even tracked variants are being tested, but the prototypes are expensive and not widely available. 
 
 You however know some lesser known variants of the first generation
 - Blade class (a much improved version of the servant class, with two greatswords replacing the forearms of the automaton. The focus lies in mobility and destructive capabilities, not armor)
