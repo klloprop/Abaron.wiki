@@ -32,4 +32,8 @@ At the start of our adventure only level 1 and 2 storms have been recorded.
 
 It is unclear if there is an origin to these storm or why their power seems to be growing. There is fierce debate about the magicality of storms and their potential antimagical properties. The study of such events proves difficult to this day. 
 
+***
+## Manifestations
+In Raphia the storms seem to manifest in a very different way, they are called the iron storms, earning their name from the deadly iron dust they propel throughout the city. 
+
 **_More remains to be uncovered._**
