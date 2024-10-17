@@ -8,6 +8,7 @@ You have learned that so called Iron Storms occur here.
 You learned of a place called Ai´ruma, the original arcane ruins of the metal city.
 
 You found the Dustwell, the pit that connects modern Raphia and Ai´ruma.
+
 _**There is more to be learned here.**_
 
 ## Ramshorn Area
