@@ -3,11 +3,18 @@ Raphia is the captial of these lands.
 
 Ornate Metal towers rise far into the sky, iron particles can be found even in the surroundings of Raphia from its many furnaces and construction sites.
 
+Arkus and his brother Tanyll call Raphia home. Carmelio used to live here with Arkus.
+
+Giant Metal Furnaces are located in the center base of the city, providing the metal for the surrounding construction sites.
+
 You have learned that so called Iron Storms occur here.
-
+#### Ai´ruma
 You learned of a place called Ai´ruma, the original arcane ruins of the metal city.
-
+#### Dustwell
 You found the Dustwell, the pit that connects modern Raphia and Ai´ruma.
+
+Their are possibly many many ways connecting the Dustwell to Raphia and Ai´ruma, but most of them lay hidden behind brick-stone walls. 
+In the Dustwell reside the Scrappers, a large intelligent and tool-proficient bird species.
 
 _**There is more to be learned here.**_
 
