@@ -36,3 +36,11 @@ Knowing only one place magical enough in Raphia, the party decides to head to Ai
 (without Kenny and Mik)
 
 On the search for a lead to find the mysterious alchemist and artificer duo, the group braves a descend into the Dustwell. The way down proved to be more difficult than anticipated. The narrow path made mostly of scraps affixed to the wall of the Dustwell gave way, revealing an alternative path through buried and abandoned buildings. Following the alternative path, the group stumbled upon a the next of scrappers, intelligent birds that use the scrap in the Dustwell to create armor, decoration and their nests. The heroes soon learned that these birds are extremely territorial. A fight ensued resulting in one dead scrapper and the party fleeing from the nest. Eventually they all made it to the bottom of the Dustwell. Now they have to navigate the iron-dust filled ruins and debris. 
+
+## Session 6
+(without Kenny and Mik, Ghost was being a Ghost)
+Party discusses the Curse upon Nailos head, then a wind burst lifts the iron-dust and makes the bottom of the Dustwell possible, many things could be seen living or rather spending live down here. Amongst the many creatures and bots were 2 peculiar bots, a many legged drill bot and a hovering bot with a glass head. These two seemed to move as a pair and with purpose. The group eventually followed the bots into the desolate ruins of Ai´ruma before abandoning the pursuit, fearing another combat. 
+
+Choosing to follow the bots at a larger distance the party stumbled upon a large collapsed section of Ai´ruma with the only way forward via large sewer pipes. Upon further inspection and an unfortunate solo trip from Noon, a small combat encounter ensued which was eventually ended with the help of a new arrival, Aaron a Starwielder mage. 
+
+As it turns out Aaron and Reverie share a past and know each other quite well. This prompts Aaron to help the party and guide them through the sewers to his camp. Once there Aaron shows the party the subjects of his current studies, automatons that life in harmony with nature, here in hidden caves below even Ai´ruma. Tense and emotional conversations end this session, as Aaron and Reverie catch up and talk about events past and as Mask talks to Akira about their Mother-Daughter relationship with Noon.
