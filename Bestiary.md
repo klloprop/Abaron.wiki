@@ -10,20 +10,20 @@ They have started living in the Dustwell and collecting the scraps for their own
 
 ## "Drill Bot"
 A 6 legged drill bot seen in the Dustwell.
-![](obsidian://open?vault=PnPObsidian&file=Campaigns%2FAbaron%20Campaign%2FImages%2Fsearchengine_art.jpg)
+![searchengine_art](https://github.com/user-attachments/assets/1b8aec8d-cfd3-40e4-a055-d13b5ffc2b66)
 
 ## "Glass Head"
 A floating small bot, seen in the Dustwell.
-![](obsidian://open?vault=PnPObsidian&file=Campaigns%2FAbaron%20Campaign%2FImages%2Fcryobot_art.jpg)
+![cryobot_art](https://github.com/user-attachments/assets/e49b2b68-36e2-462a-aed6-fba7b84a69f8)
 
 ## Collector
 A huge thing collecting various dumped things in the Dustwell.
+![collector_art](https://github.com/user-attachments/assets/1475c196-b16e-4947-9b0d-03afc22fc3cc)
 
-![](obsidian://open?vault=PnPObsidian&file=Campaigns%2FAbaron%20Campaign%2FImages%2Fcollector_art.jpg)
 ## Deep Sea Drop
 A tiny ooze that often resides in sewers and feeds of magic. 
-![](obsidian://open?vault=PnPObsidian&file=Campaigns%2FAbaron%20Campaign%2FImages%2Fdeepseadrop_art.jpg)
+![deepseadrop_art](https://github.com/user-attachments/assets/6859d963-6e16-464a-b59c-1ce7121d1088)
 
 ## Deep Sea Flood
 A large ooze that is comprised of many individual deep sea drops that bonded together into a larger being. These can be found residing in the sewers of Ai´ruma, feasting on the residual magic in the iron dust that is swept there from the dust well. And should an organic creature be unlucky enough to stumble upon one of these colonies, they will be faced with a deadly predator. 
-![](obsidian://open?vault=PnPObsidian&file=Campaigns%2FAbaron%20Campaign%2FImages%2Fdeepseaflood_art.jpg)
+![deepseaflood_art](https://github.com/user-attachments/assets/f207d1f3-0e40-440b-a46c-d96428ad1dd5)
