@@ -17,7 +17,7 @@ A floating small bot, seen in the Dustwell.
 ![cryobot_art](https://github.com/user-attachments/assets/e49b2b68-36e2-462a-aed6-fba7b84a69f8)
 
 ## Collector
-A huge thing collecting various dumped things in the Dustwell.
+A huge thing collecting various dumped items in the Dustwell.
 ![collector_art](https://github.com/user-attachments/assets/1475c196-b16e-4947-9b0d-03afc22fc3cc)
 
 ## Deep Sea Drop
