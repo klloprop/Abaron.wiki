@@ -47,3 +47,11 @@ Party discusses the Curse upon Nailos head, then a wind burst lifts the iron-dus
 Choosing to follow the bots at a larger distance the party stumbled upon a large collapsed section of Ai´ruma with the only way forward via large sewer pipes. Upon further inspection and an unfortunate solo trip from Noon, a small combat encounter ensued which was eventually ended with the help of a new arrival, Aaron a Starwielder mage. 
 
 As it turns out Aaron and Reverie share a past and know each other quite well. This prompts Aaron to help the party and guide them through the sewers to his camp. Once there Aaron shows the party the subjects of his current studies, automatons that life in harmony with nature, here in hidden caves below even Ai´ruma. Tense and emotional conversations end this session, as Aaron and Reverie catch up and talk about events past and as Mask talks to Akira about their Mother-Daughter relationship with Noon.
+
+## Session 7
+(Without Mik, partially without Four and Hime)
+
+The party decides to rest before risking an interaction with the automatons in the village. During the rest Mask and Sasha bond a little and fish for explosive crystals, just before Sasha uses his uncanny abilities to peek into Masks uncertain future. Carmelio and Arkus have a heartfelt conversation about the role of each other in their lives. Reverie and Nailo try to build trust, but are stopped by their own problems.
+
+The next day they approach the tree and the automatons. After a tense start to their interaction, Carmelio is beckoned towards the tree. A voice erupts as the metal statue starts moving, asking Carmelio what he seeks. The party soon realizes that they are being tricked by fey magic and try to make a run for it. A giant moth emerges and cuts of their path, before transforming into a Archfey blocking their path and as she explains her hatred toward topside. Just before the session ended, another moth-fey landed beside the Archfey, pulling out a rapier.
+
