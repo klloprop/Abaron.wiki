@@ -27,3 +27,11 @@ A tiny ooze that often resides in sewers and feeds of magic.
 ## Deep Sea Flood
 A large ooze that is comprised of many individual deep sea drops that bonded together into a larger being. These can be found residing in the sewers of Ai´ruma, feasting on the residual magic in the iron dust that is swept there from the dust well. And should an organic creature be unlucky enough to stumble upon one of these colonies, they will be faced with a deadly predator. 
 ![deepseaflood_art](https://github.com/user-attachments/assets/f207d1f3-0e40-440b-a46c-d96428ad1dd5)
+
+## Caballine Spinefish
+A fish that Gawaine found in an underground lake below Ai´ruma. The body is covered in crystal spikes and a scale like carapace. 
+
+Despite their name the caballine spinefish is not a spinefish at all, but a unique species of cave fish. The misnomer is derived from its non-biological "spines", which are in reality formations of caballine: a rare magical mineral that can capture the power of the arcane. Caballine releases its magic in a forceful burst when shattered, but can be cut into specific facets to shape the magic into a spell.
+
+![Caballine Spinefish (square)-1](https://github.com/user-attachments/assets/30f903ab-35a9-42e6-8772-812eb8b4253e)
+
