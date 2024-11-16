@@ -30,3 +30,6 @@ A group of Brightstriders consisting of 3 Paladins and some recruits. Some chara
 
 ## Aaron Vaelarion 
 A Starwielder Mage that shares a past with Reverie, currently studying strange automatons below Raphia. 
+
+## The fey in caves
+Two moth-fey life in the caves below Ai´ruma.
