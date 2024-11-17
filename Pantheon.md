@@ -24,6 +24,7 @@ The gods and their realms are heavily WIP, everything you read here may well be 
 
 ---
 ## Ades, God of the Stars
+Primordial God of the Cosmos
 Also known as:
 - Lord of the Cosmos
 
@@ -51,6 +52,7 @@ Domains:
 
 ___
 ## Urmis, God of the Wild
+Primordial God of the Earth
 Domains:
 - life
 - nature
@@ -71,7 +73,7 @@ Domains:
 ---
 
 ## Nocros, God of the Deep
-The third primordial god.
+Primordial God of the Deep
 
 Domains:
 - burial
