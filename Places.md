@@ -12,6 +12,8 @@ You have learned that so called Iron Storms occur here.
 You learned of a place called Ai´ruma, the original arcane ruins of the modern metal city.
 #### The Caves
 Accessible from sewer pipes in Ai´ruma, one can wander into lush caves filled with all matter of curious flora and fauna. The sewer pipes and their residents seem to be acting as a sort of filter for the caves beyond, cleaning the air of the iron-dust and allowing for life to flourish. Amongst the residents in this cave are huge automatons made of scrap, who live in connection with nature. 
+
+These automatons are being led by two moth-fey.
 #### Dustwell
 You found the Dustwell, the pit that connects modern Raphia and Ai´ruma.
 
