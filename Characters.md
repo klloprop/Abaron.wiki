@@ -8,6 +8,8 @@ The Tabaxi that held the speech in Session 1 in Narthwith. Whistleblower of the 
 ## Finkas Leafpot
 Sergant of the Ivory dominion.
 
+![Finkas Leafpot](https://github.com/user-attachments/assets/1bf8dc29-cb5f-40c2-86de-4cca0470d431)
+
 ## Blue Dragonborn lady
 Maybe a General of the Ivory dominion?
 
@@ -31,5 +33,8 @@ A group of Brightstriders consisting of 3 Paladins and some recruits. Some chara
 ## Aaron Vaelarion 
 A Starwielder Mage that shares a past with Reverie, currently studying strange automatons below Raphia. 
 
-## The fey in caves
+## The fey in the caves
 Two moth-fey life in the caves below Ai´ruma.
+![Moffolistril](https://github.com/user-attachments/assets/bd8cfe82-11c1-4236-9e2e-b9162ec40a77)
+![Vanulloth](https://github.com/user-attachments/assets/66262f41-5d91-4633-9b40-131219b670f7)
+
