@@ -25,6 +25,7 @@ The gods and their realms are heavily WIP, everything you read here may well be 
 ---
 ## Ades, God of the Stars
 Primordial God of the Cosmos
+
 Also known as:
 - Lord of the Cosmos
 
