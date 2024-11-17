@@ -1,6 +1,7 @@
 # General Cast
 ## Vhaerun 
 A mysterious drow with some connection to our prince of the Penumbra Nailo.
+![Vhaerun](https://github.com/user-attachments/assets/1a234f42-9a87-474b-b472-939cd4c2a3c0)
 
 ## Mask
 The Tabaxi that held the speech in Session 1 in Narthwith. Whistleblower of the Starwielder dominion.
