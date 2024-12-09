@@ -8,6 +8,9 @@ Arkus and his brother Tanyll call Raphia home. Carmelio used to live here with A
 Giant Metal Furnaces are located in the center base of the city, providing the metal for the surrounding construction sites.
 
 You have learned that so called Iron Storms occur here.
+#### The Vortex Spa 
+A spa featuring a vortex in one of their pools as an attraction.
+
 #### Ai´ruma
 You learned of a place called Ai´ruma, the original arcane ruins of the modern metal city.
 #### The Caves
