@@ -34,8 +34,13 @@ A group of Brightstriders consisting of 3 Paladins and some recruits. Some chara
 ## Aaron Vaelarion 
 A Starwielder Mage that shares a past with Reverie, currently studying strange automatons below Raphia. 
 
-## The fey in the caves
-Two moth-fey life in the caves below Ai´ruma.
+## Moffolistril
+Currently residing in the caves below Ai´ruma. Moffolistril is building an army of giant scrap automatons that possess the ability to transform, in order to invade Raphia to eliminate the careless progress that pervades Raphia.
+
+As so often the fey show us what magic is truly capable of, so has Moffolistril shown unprecedented magic in controlling automatons fully and completely. A new kind of magic? Metallurgy? 
 ![Moffolistril](https://github.com/user-attachments/assets/bd8cfe82-11c1-4236-9e2e-b9162ec40a77)
+
+## Vanulloth
+The mysterious rapier wielding partner to Moffolistril, showing a kinder connection to mortals.
 ![Vanulloth](https://github.com/user-attachments/assets/66262f41-5d91-4633-9b40-131219b670f7)
 
