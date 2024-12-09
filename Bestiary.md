@@ -35,3 +35,10 @@ Despite their name the caballine spinefish is not a spinefish at all, but a uniq
 
 ![Caballine Spinefish (square)-1](https://github.com/user-attachments/assets/30f903ab-35a9-42e6-8772-812eb8b4253e)
 
+## Kelpie
+These creatures once lived in large rivers and pulled those foolish enough to get on their backs into the deep. Now only a handful reside beneath Raphia in underground waterways that run throughout the ruins of what once was. 
+
+While these Kelpie do not know a "normal" life they still play by the same rules, make sure to put a bridle on it before you attempt to ride, or it will drown you.
+
+![Kelpie 2](https://github.com/user-attachments/assets/449ddfef-89d5-415f-a0d9-dd7576bf598b)
+
