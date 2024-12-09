@@ -26,6 +26,7 @@ An orc artificer... more could be learned here.
 Part of the infamous "terrorist" duo in Raphia. 
 
 Lucius is the alchemist of the group and a dryad. More could be learned here.
+
 ![Lucius](https://github.com/user-attachments/assets/c80f5c55-f614-430d-8828-cce5869286ac)
 
 ## The Mysterious Contact
