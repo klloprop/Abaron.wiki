@@ -19,21 +19,23 @@ But of course the time of prosperity left again. The dryads could not support th
 
 This sparked a conflict. The wish for a better life burned bright in the humanoids as they took things into their own hands.  They cut down living trees to fuel their fires, and to build their shelters. As far as I can tell this is the first time any humanoid disobeyed the fey directly.
 
-The dryads were enraged. As they stormed as they stormed into the small town they were met by Aliana and other humanoids. 
+The dryads were enraged. As they stormed into the small town they were met by Aliana and other humanoids. 
 
 'We will take what we need and no more, but you need to let us survive' Aliana pleaded. 
 
-But the dryads could not bear to watch their brethren be cut down. The battle between the emerald grove and Ai`ruma lasted for an entire day. Many humanoids lost their life in the battle, but the emerald grove was entirely destroyed. I still remember the multicolored flames that raged through the forests as Aliana burned them all. Her magic was beautiful and beyond anything I had ever seen, fire that could devour magic and burn in all the colors of a rainbow.
+But no compromise could be found.
+
+The battle between the emerald grove and Ai`ruma lasted for an entire day. Many humanoids lost their life in the battle, but the emerald grove was entirely destroyed. I still remember the multicolored flames that raged through the forests as Aliana burned them all. Her magic was beautiful and beyond anything I had ever seen, fire that could devour magic and burned in all the colors of a rainbow.
 
 No other fey intervened, scared of the powers that Aliana wielded.
 
-In the end the humans took more than they needed to survive and large parts of the Emerald Forest were cut down. I do not think Aliana to be a liar, the allure to take what you can is strong.
+In the end the humans took more than they needed to survive and large parts of the Emerald Forest were cut down to fuel their ceaseless progress. I do not think Aliana to be a liar.
 
 Dedicated to Aliana, a brilliant young girl that grew up to be the Flame of Ambition."
 
 Addendum:
-I think back to that time and ponder whether I should have interceded, but in the end the mortal violence was not unlike fey violence. 
-I wish to observe them more.
+"I think back to that time and ponder whether I should have interceded, but in the end the mortal violence was not unlike fey violence. 
+I wish to observe them more."
 
 
 
