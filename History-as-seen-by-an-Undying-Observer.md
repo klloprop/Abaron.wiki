@@ -1,5 +1,5 @@
 # Of Trees and Axes
-"For millennia the fey had ruled over Abaron. Their main concerns were with themselves, with their own interests and politics. At first only very few paid attention to the little humanoids that started using tools and banding together in communities. They were still so very insignificant, but they learned and adapted. To the fey they were mere fletchlings, just so learning how to walk in a world that belonged to the fey. I had the great pleasure to observe a humanoid community early on.
+"For millennia the fey had ruled over Abaron. Their main concerns were with themselves, with their own interests and politics. At first only very few paid attention to the little humanoids that started using tools and banding together in communities. They were still so very insignificant, but they learned quickly. To the fey they were mere fletchlings, just so learning how to walk in a world that belonged to the fey. I had the great pleasure to observe a humanoid community early on.
 
 They are different to us, their lives short and full of ambition, their generations faster and so their numbers explode easily in favorable conditions, maybe in as little as a few hundred years. I of course tried not to meddle in their natural progression and mostly kept my distance.
 
