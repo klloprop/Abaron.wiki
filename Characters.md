@@ -15,9 +15,18 @@ Sergant of the Ivory dominion.
 Maybe a General of the Ivory dominion?
 
 # Characters in Raphia
+## Raphias Most Wanted
+### Shuni Twinband
+(She/They)
+Part of the infamous "terrorist" duo in Raphia. 
 
-## Alchemist and Artificer Duo
-A duo in Raphia that seem to be opposed to the recent developments in Raphia.
+An orc artificer... more could be learned here. 
+### Lucius
+(He/They)
+Part of the infamous "terrorist" duo in Raphia. 
+
+Lucius is the alchemist of the group and a dryad. More could be learned here.
+![Lucius](https://github.com/user-attachments/assets/c80f5c55-f614-430d-8828-cce5869286ac)
 
 ## The Mysterious Contact
 The mysterious person that might have the ability to help the party and answer questions. 
@@ -33,14 +42,14 @@ A group of Brightstriders consisting of 3 Paladins and some recruits. Some chara
 
 ## Aaron Vaelarion 
 A Starwielder Mage that shares a past with Reverie, currently studying strange automatons below Raphia. 
-
-## Moffolistril
+## The Fey beneath Raphia
+### Moffolistril
 Currently residing in the caves below Ai´ruma. Moffolistril is building an army of giant scrap automatons that possess the ability to transform, in order to invade Raphia to eliminate the careless progress that pervades Raphia.
 
 As so often the fey show us what magic is truly capable of, so has Moffolistril shown unprecedented magic in controlling automatons fully and completely. A new kind of magic? Metallurgy? 
 ![Moffolistril](https://github.com/user-attachments/assets/bd8cfe82-11c1-4236-9e2e-b9162ec40a77)
 
-## Vanulloth
+### Vanulloth
 The mysterious rapier wielding partner to Moffolistril, showing a kinder connection to mortals.
 ![Vanulloth](https://github.com/user-attachments/assets/66262f41-5d91-4633-9b40-131219b670f7)
 
