@@ -1,1 +1,4 @@
 # Of Dryads and Trees
+"For millennia the fey had ruled over Abaron. Their main concerns were with themselves, with their own troubles and their politics. At first only very few paid attention to the little humanoids that started using tools and banding together in communities. They were still so very insignificant, but they learned and adpated grew and grew. To the fey they were mere fletchlings, just so learning how to walk in a world that belonged to the fey.
+
+Although those fletchlings were different. Their lives short and full of ambition. Their generations more numerous and so their numbers started exploding in just a few hundred years.
