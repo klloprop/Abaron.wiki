@@ -11,7 +11,8 @@ Sergant of the Ivory dominion.
 
 ![Finkas Leafpot](https://github.com/user-attachments/assets/1bf8dc29-cb5f-40c2-86de-4cca0470d431)
 
-## Blue Dragonborn lady
+## The Ivory Might
+The Blue dragonborn lady, her right arm is a mechanical wonder.
 Maybe a General of the Ivory dominion?
 
 # Characters in Raphia
