@@ -43,6 +43,9 @@ A group of Brightstriders consisting of 3 Paladins and some recruits. Some chara
 
 ## Aaron Vaelarion 
 A Starwielder Mage that shares a past with Reverie, currently studying strange automatons below Raphia. 
+
+![41e23975fb206da969f6f75109c0d86f](https://github.com/user-attachments/assets/868a3d94-54e2-4c8d-a88d-5939b8d2b685)
+
 ## The Fey beneath Raphia
 ### Moffolistril
 Currently residing in the caves below Ai´ruma. Moffolistril is building an army of giant scrap automatons that possess the ability to transform, in order to invade Raphia to eliminate the careless progress that pervades Raphia.
