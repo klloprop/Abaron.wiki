@@ -16,9 +16,10 @@ Sergant of the Ivory dominion.
 The Blue dragonborn lady, her right arm is a mechanical wonder.
 Maybe a General of the Ivory dominion?
 
-Temporary Art
+Temporary Art, Mix the two below
 
 ![60e6c7bd-f2f4-4056-905f-b5497d3c13af](https://github.com/user-attachments/assets/13eebb6a-d42c-437f-aa8a-43d263d9a012)
+![6bb15c1156d2b0da0d0df34a5d7675fa](https://github.com/user-attachments/assets/f722603a-e755-42ed-80c8-11d3e7750895)
 
 ## Guldur Keteeruae
 A drow Golden Knight, seemingly having fallen in the ranks recently due to some unknown event.
