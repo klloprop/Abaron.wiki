@@ -61,6 +61,11 @@ A group of Brightstriders consisting of 3 Paladins and some recruits. Some chara
 A Starwielder Mage that shares a past with Reverie, currently studying strange automatons below Raphia. 
 
 ![41e23975fb206da969f6f75109c0d86f](https://github.com/user-attachments/assets/868a3d94-54e2-4c8d-a88d-5939b8d2b685)
+## Gawaine (the second)
+A Sunchaser moth that landed in Gawaines hair and graciously was brought to the surface where he could escape the iron dust. In the meantime he taught Gawaine about fey-Alchemy and bestowed his Alchemists Gamut upon him.
+
+![sunchasermoth_art](https://github.com/user-attachments/assets/8a00925c-7ecd-446e-ad50-4be10bbfd96e)
+
 
 ## The Fey beneath Raphia
 ### Moffolistril
