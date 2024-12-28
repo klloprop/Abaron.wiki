@@ -16,6 +16,15 @@ Sergant of the Ivory dominion.
 The Blue dragonborn lady, her right arm is a mechanical wonder.
 Maybe a General of the Ivory dominion?
 
+## Guldur Keteeruae
+A drow Golden Knight, seemingly having fallen in the ranks recently due to some unknown event.
+
+Has helped the party escape the Head Quarters of the Brightstriders and covered for the party.
+
+Has been close to Summer Afternoon (Noon), but their exact history remains a secret.
+
+![67c7bd9aa21527fc5e08340f3b5a285ccec28ba2_hq](https://github.com/user-attachments/assets/42096aed-6dc2-4205-ad45-92aa2b74b133)
+
 # Characters in Raphia
 ## Raphias Most Wanted
 ### Shuni Twinband
