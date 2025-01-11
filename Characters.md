@@ -45,8 +45,13 @@ Lucius is the alchemist of the group and a dryad. More could be learned here.
 
 ![Lucius](https://github.com/user-attachments/assets/c80f5c55-f614-430d-8828-cce5869286ac)
 
-## The Mysterious Contact
+## Arnael Gleamlight
 The mysterious person that might have the ability to help the party and answer questions. 
+
+A giant Barnowl Owlin wearing a fancy 3 piece suit. They first met in Raphia in Session 11.
+
+![image](https://github.com/user-attachments/assets/3710e95b-c543-4cfb-b8c1-70e956e06755)
+![image](https://github.com/user-attachments/assets/f3af70a2-439e-41f8-b20b-f6bd7d4c1c02)
 
 ## Tanyll
 Arkus sick brother, currently residing in Raphia. 
