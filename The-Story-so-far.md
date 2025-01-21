@@ -102,7 +102,7 @@ For now they can rest and recover.
 Still the next day awaits. This is story is far from over.
 
 ## Session 11 
-(Without Kenny and Mik)
+(Without Mik)
 
 The party is reeling from the events of the last session. The evening is spent recouperating and spending time together. 
 
