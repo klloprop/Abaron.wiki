@@ -42,3 +42,16 @@ While these Kelpie do not know a "normal" life they still play by the same rules
 
 ![Kelpie 2](https://github.com/user-attachments/assets/449ddfef-89d5-415f-a0d9-dd7576bf598b)
 
+# Umbra (the entire Underground)
+## Deathwalkers
+![image](https://github.com/user-attachments/assets/f3d492ed-2713-4b62-b6fc-b20ee1f19b42)
+![image](https://github.com/user-attachments/assets/b4131fad-a612-4779-9338-61eabd2e3166)
+
+Also: Deatheater, Shadowbeast, Death, Reapers
+
+Ancient fey spirits that were created of some pure form of magic. These beings do not obey the rules that every other living thing has to follow. They do not die or really eat. Their existence as well as their nature is a complete mystery to all. 
+
+What is known is that these creatures are attracted to death, they will appear in places of great tragedy or suffering, either as a precursor to mass death or simply as a consequence of it. They appear in many different forms and are amongst the most deadly phenomena every observed. A weak mind might perish if it simply gazes at a deathwalker,  the touch of one is sure to wither and kill anything. 
+
+The only upside is that they do not seem to care or even notice living things, they do not hunt or really react to anything. While these apparitions are deeply unsettling they are easily avoided.
+
