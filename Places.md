@@ -36,6 +36,7 @@ _**Secrets await to be learned here.**_
 A city in the Penumbra (underground area) of Abaron.
 
 The Brightstrider Dominion has made attempts to occupy Menzo by means of warfare. This war has been named the war of Shadow and Light. 
+
 _**The shadows hold secrets here.**_
 
 ## Red Forest
