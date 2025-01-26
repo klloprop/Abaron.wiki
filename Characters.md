@@ -1,18 +1,26 @@
 # General Cast
 ## Vhaerun 
+(He/Him)
+
 A mysterious drow with some connection to our prince of the Penumbra Nailo.
 
 ![IMG_1602](https://github.com/user-attachments/assets/9cf1de38-ab0a-4738-a0dc-2f58f3fb6c2e)
 
 ## Mask
+(He/??/who the fuck knows)
+
 The Tabaxi that held the speech in Session 1 in Narthwith. Whistleblower of the Starwielder dominion.
 
 ## Finkas Leafpot
+(He/Him)
+
 Sergant of the Ivory dominion.
 
 ![Finkas Leafpot](https://github.com/user-attachments/assets/1bf8dc29-cb5f-40c2-86de-4cca0470d431)
 
 ## The Ivory Might
+(??/??)
+
 The Blue dragonborn lady, her right arm is a mechanical wonder.
 Maybe a General of the Ivory dominion?
 
@@ -22,6 +30,8 @@ Temporary Art, Mix the two below
 ![6bb15c1156d2b0da0d0df34a5d7675fa](https://github.com/user-attachments/assets/f722603a-e755-42ed-80c8-11d3e7750895)
 
 ## Guldur Keteeruae
+(He/Him)
+
 A drow Golden Knight, seemingly having fallen in the ranks recently due to some unknown event.
 
 Has helped the party escape the Head Quarters of the Brightstriders and covered for the party.
@@ -46,7 +56,11 @@ Lucius is the alchemist of the group and a dryad. More could be learned here.
 ![Lucius](https://github.com/user-attachments/assets/c80f5c55-f614-430d-8828-cce5869286ac)
 
 ## Arnael Gleamlight
+(He/Him)
+
 The mysterious person that might have the ability to help the party and answer questions. 
+
+Arneal is often considered an Owlin, but is part of an mostly forgotten race of giant Owls residing in the feywild. Therefore he does not have arms, but does posses the power of speech and the ability to weave the arcane.
 
 A giant Barnowl Owlin wearing a fancy 3 piece suit. They first met in Raphia in Session 11.
 
@@ -54,19 +68,24 @@ A giant Barnowl Owlin wearing a fancy 3 piece suit. They first met in Raphia in 
 ![image](https://github.com/user-attachments/assets/f3af70a2-439e-41f8-b20b-f6bd7d4c1c02)
 
 ## Tanyll
+(He/Him)
+
 Arkus sick brother, currently residing in Raphia. 
 
 ## Agdan Highhead
+(He/Him)
+
 Resident Engineer of Torrine, a small Village outside of Raphia now abandoned as work has been taken over by machines.
 
-## A group of Brightstriders
-A group of Brightstriders consisting of 3 Paladins and some recruits. Some characters here were relevant, but who?
-
 ## Aaron Vaelarion 
+(He/Him)
+
 A Starwielder Mage that shares a past with Reverie, currently studying strange automatons below Raphia. 
 
 ![41e23975fb206da969f6f75109c0d86f](https://github.com/user-attachments/assets/868a3d94-54e2-4c8d-a88d-5939b8d2b685)
 ## Gawaine (the second)
+(He/It)
+
 A Sunchaser moth that landed in Gawaines hair and graciously was brought to the surface where he could escape the iron dust. In the meantime he taught Gawaine about fey-Alchemy and bestowed his Alchemists Gamut upon him.
 
 ![sunchasermoth_art](https://github.com/user-attachments/assets/8a00925c-7ecd-446e-ad50-4be10bbfd96e)
@@ -74,12 +93,16 @@ A Sunchaser moth that landed in Gawaines hair and graciously was brought to the 
 
 ## The Fey beneath Raphia
 ### Moffolistril
+(She/Her)
+
 Currently residing in the caves below Ai´ruma. Moffolistril is building an army of giant scrap automatons that possess the ability to transform, in order to invade Raphia to eliminate the careless progress that pervades Raphia.
 
 As so often the fey show us what magic is truly capable of, so has Moffolistril shown unprecedented magic in controlling automatons fully and completely. A new kind of magic? Metallurgy? 
 ![Moffolistril](https://github.com/user-attachments/assets/bd8cfe82-11c1-4236-9e2e-b9162ec40a77)
 
 ### Vanulloth
+(He/They)
+
 The mysterious rapier wielding partner to Moffolistril, showing a kinder connection to mortals.
 ![Vanulloth](https://github.com/user-attachments/assets/66262f41-5d91-4633-9b40-131219b670f7)
 
