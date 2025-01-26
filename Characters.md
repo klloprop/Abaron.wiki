@@ -40,6 +40,26 @@ Has been close to Summer Afternoon (Noon), but their exact history remains a sec
 
 ![67c7bd9aa21527fc5e08340f3b5a285ccec28ba2_hq](https://github.com/user-attachments/assets/42096aed-6dc2-4205-ad45-92aa2b74b133)
 
+## Aaron Vaelarion 
+(He/Him)
+
+A Starwielder Mage that shares a past with Reverie, currently studying strange automatons below Raphia. 
+
+![41e23975fb206da969f6f75109c0d86f](https://github.com/user-attachments/assets/868a3d94-54e2-4c8d-a88d-5939b8d2b685)
+
+## Arnael Gleamlight
+(He/Him)
+
+The mysterious person that might have the ability to help the party and answer questions. 
+
+Arneal is often considered an Owlin, but is part of an mostly forgotten race of giant Owls residing in the feywild. Therefore he does not have arms, but does posses the power of speech and the ability to weave the arcane.
+
+A giant Barnowl Owlin wearing a fancy 3 piece suit. They first met in Raphia in Session 11.
+
+![image](https://github.com/user-attachments/assets/3710e95b-c543-4cfb-b8c1-70e956e06755)
+![image](https://github.com/user-attachments/assets/f3af70a2-439e-41f8-b20b-f6bd7d4c1c02)
+
+
 # Characters in Raphia
 ## Raphias Most Wanted
 ### Shuni Twinband
@@ -55,18 +75,6 @@ Lucius is the alchemist of the group and a dryad. More could be learned here.
 
 ![Lucius](https://github.com/user-attachments/assets/c80f5c55-f614-430d-8828-cce5869286ac)
 
-## Arnael Gleamlight
-(He/Him)
-
-The mysterious person that might have the ability to help the party and answer questions. 
-
-Arneal is often considered an Owlin, but is part of an mostly forgotten race of giant Owls residing in the feywild. Therefore he does not have arms, but does posses the power of speech and the ability to weave the arcane.
-
-A giant Barnowl Owlin wearing a fancy 3 piece suit. They first met in Raphia in Session 11.
-
-![image](https://github.com/user-attachments/assets/3710e95b-c543-4cfb-b8c1-70e956e06755)
-![image](https://github.com/user-attachments/assets/f3af70a2-439e-41f8-b20b-f6bd7d4c1c02)
-
 ## Tanyll
 (He/Him)
 
@@ -77,12 +85,7 @@ Arkus sick brother, currently residing in Raphia.
 
 Resident Engineer of Torrine, a small Village outside of Raphia now abandoned as work has been taken over by machines.
 
-## Aaron Vaelarion 
-(He/Him)
 
-A Starwielder Mage that shares a past with Reverie, currently studying strange automatons below Raphia. 
-
-![41e23975fb206da969f6f75109c0d86f](https://github.com/user-attachments/assets/868a3d94-54e2-4c8d-a88d-5939b8d2b685)
 ## Gawaine (the second)
 (He/It)
 
