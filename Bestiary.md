@@ -55,3 +55,4 @@ What is known is that these creatures are attracted to death, they will appear i
 
 The only upside is that they do not seem to care or even notice living things, they do not hunt or really react to anything. While these apparitions are deeply unsettling they are easily avoided.
 
+Deathwalkers were most recently spotted on the fields in front of Menzoberranzan, foreshadowing mass death of the war between Shadown and Light.
