@@ -56,9 +56,13 @@ Arneal is often considered an Owlin, but is part of an mostly forgotten race of 
 
 A giant Barnowl Owlin wearing a fancy 3 piece suit. They first met in Raphia in Session 11.
 
-![image](https://github.com/user-attachments/assets/3710e95b-c543-4cfb-b8c1-70e956e06755)
-![image](https://github.com/user-attachments/assets/f3af70a2-439e-41f8-b20b-f6bd7d4c1c02)
+Lore Version (Giant Owl)
 
+![image](https://github.com/user-attachments/assets/3710e95b-c543-4cfb-b8c1-70e956e06755)
+
+Human Version
+
+![image](https://github.com/user-attachments/assets/89103f17-bc5b-464c-a538-a9c9bb5b6447)
 
 # Characters in Raphia
 ## Raphias Most Wanted
