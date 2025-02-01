@@ -37,6 +37,46 @@ Addendum:
 "I think back to that time and ponder whether I should have interceded, but in the end the mortal violence was not unlike fey violence. 
 I wish to observe them more."
 
+# The First Fey
+
+Creation was still young in those early days. The arcane was still a concept, worlds still being born.
+
+Me and my brethren followed the magic. Through many worlds we wandered, many years we searched.
+Then we found it. The perfect world.
+
+We looked upon empty lands full of potential so we began to wander and sow seeds. After we explored the skies and the surface, we found the caves, caves that lead deeper and deeper. 
+Some of my brethren stayed behind, still some continued on. We first found fiery pits and only infinite darkness and depth beyond. We tried to sow our seeds there, but others were arriving, the horned and fiery. In the end we left their realm untouched.
+
+Those first days were filled with wonder and creation. 
+Of course we were not the first to step foot into this world. There were three creators present, watching over us. We talked for weeks and weeks, sharing our plans. These were good times. 
+
+Next the humans came, the emerald grove burned and Aliana rose. 
+The first act of violence.
+We needed to respond, but at first we did not know how. Then the Nameless King rose and united the fey. 
+
+These fey, we, would become known as the first fey. 
+The Nameless King led us into a war against the humans. 
+
+Their magic unprecedented, their numbers steadily replenishing. Even though some fey fell, the humans were no match for us. Our King decided not to destroy them, a kindness that we would come to regret.
+
+During the war the horned and fiery rose up from the depths, trying to claim more land for themselves. Of course the wrath of our king quickly send them fleeing, never to return again from those depths. My brethren are horrifying things to behold.
+
+However, for every suffering a wisdom is learned. The war showed us that there was not enough for the fey and the humans in this world. 
+
+So the fey came together and created a reflection of the world for the humans, a place for them to live.
+
+The fey led them there to that other place and let them live, let them flourish. 
+
+Many years of relative peace followed. Fey mingled with Humans and the number of the first fey dwindled. Bloodlines merged. 
+
+Today few remain. 
+
+Something tells me the first fey will either cause or at least be around to witness the end of this world.
+
+For now I will keep to myself, my brethren terrify me.
+
+
+
 
 
 
