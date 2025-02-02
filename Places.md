@@ -11,6 +11,8 @@ You have learned that so called Iron Storms occur here.
 #### The Vortex Spa 
 A spa featuring a vortex in one of their pools as an attraction.
 #### The green cove
+Also: The Emerald grove
+
 A small room in an abandoned warehouse where Shuni Twinband and Lucius, Raphias most wanted, reside.
 #### Ai´ruma
 You learned of a place called Ai´ruma, the original arcane ruins of the modern metal city.
