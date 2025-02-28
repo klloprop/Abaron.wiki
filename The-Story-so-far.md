@@ -130,7 +130,7 @@ Carmelio has a emotional but overall mixed interaction with Arneal in which it i
 
 Reverie has a short conversation about the study ground with Arneal, but only learns that it possibly is the best guarded secret in the Starwielder dominion and that promising young mages are recruited to work there. Knowing that Aaron and herself where the two best students in her time at the academy she utilizes the sea of knowledge to figure out where Aaron is and learns he is leaving the city. She runs down toward the edge of Raphia desperate to meet Aaron before he leaves. With a natural 20 on the check Reverie arrives just before Aaron at the gate, sweating and out of breath. The following conversation reveals that Aaron has been looking for the truth behind Reveries family tragedy for all this time and he has been invited to work at the study grounds, finally having the opportunity to learn what secrets that thing holds. As the weight of their responsibilities and plans weighs down on the pair, their emotions run wild and they share their first kiss.
 
-Session 13
+## Session 13
 (without Mik and Kenny) 
 
 Plan to foil dominions
@@ -143,7 +143,7 @@ Arkus and Ivvory being british
 
 Party getting ready to leave
 
-Session 14
+## Session 14
 (Without Kenny and Mik)
 
 Party left
