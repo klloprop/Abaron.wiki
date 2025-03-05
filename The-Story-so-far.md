@@ -133,23 +133,27 @@ Reverie has a short conversation about the study ground with Arneal, but only le
 ## Session 13
 (without Mik and Kenny) 
 
-Plan to foil dominions
+Aaron and Reverie are sharing some time together after their first kiss, the full events can be seen in the Roleplay thread called "Idiots in Love". Vhaerun and Nailo have a long conversation about their past, about Nailos fears and responsibilities and together. Eventually they form a plan to support the penumbra from the outside, in turn helping Nailo regain some confidence. They plan to scout out and disrupt the Brightstrider movements from the outside, while trying to establish a channel of communication with Menzo.
 
-Aaron and Reverie being cute
+Arkus visits the local police station before leaving Raphia for a while. There he seeks out the holding cell and pays the bail for a tiefling called Ivvory. It turns out Ivvory and Arkus go way back and Ivvory has been locked away for some small made up reason. Now finally free again they catch up quickly and decide that Ivvory will join the rest of the group.
 
-Vhaerun and Nailo being angsty
-
-Arkus and Ivvory being british
-
-Party getting ready to leave
+As the Session ends everyone arrives at the designated spot to leave Raphia for a long while.
 
 ## Session 14
 (Without Kenny and Mik)
 
-Party left
+The session starts with everyone arriving at the place to meet with Arneal. Reverie has many flowers in her hair and has entered her summer season, evident on most of her body. Mask arrives sheepishly hiding behind carmelio as they are wearing a new dress. In addition to that Ivvory arrives with Arkus in tow. 
 
-Party died
+After a short moment the party gets into a large carriage (dont ask) and they make off to some witch to procure curse wards going forward to move against the dominions.
 
-Arneal does things
+On their travels they are intercepted by a golden knight and a small ensemble of primordial mages and paladins. Pascal-Phillipe seeks answers regarding a sword artifact, specifically he seeks Akria for some yet unkown reason. The situation quickly escalates as he recognize Noon, formerly known as Summer Afternoon, and demands her head.
 
-Party lives again
+The ensuing fight is brutal and sees the heroes scattered. After a few turns Carmelio receives a strong hit from Pascal-Phillipe and goes down, his core overloading and exploding, injuring many.
+
+Using this moment and a a good use of Noons Everfrost touch they manage to break the concentration of Pascal-Phillipes Banishment spell, allowing Arneal in his monstrous form to finally help the party. Soon after they manage to retrieve the wounded and flee from the Brightstriders for a moment, Arneal soon turning back to buy the group more time.
+
+Carmelio was destroyed, many of his core components still intact. Roughly half of the party was unconscious due to their wounds.
+
+After a tense moment and a use of the sea of knowledge from Reverie, she convinces Arkus to help her revive Carmelio, but not without a compromise. Arkus installs a failsafe that, should Carmelio ever be strongly damaged again and the core energy surge, redirect all that energy into his heart, vaporizing him immediately.
+
+The session ended as Carmelio opens his eyes once more.
