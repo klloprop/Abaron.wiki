@@ -157,3 +157,5 @@ Carmelio was destroyed, many of his core components still intact. Roughly half o
 After a tense moment and a use of the sea of knowledge from Reverie, she convinces Arkus to help her revive Carmelio, but not without a compromise. Arkus installs a failsafe that, should Carmelio ever be strongly damaged again and the core energy surge, redirect all that energy into his heart, vaporizing him immediately.
 
 The session ended as Carmelio opens his eyes once more.
+
+Between this and the next session the events of the 'Cracks through the Mask' and 'The Aftermath' role play thread take place.
