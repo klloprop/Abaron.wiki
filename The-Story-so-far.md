@@ -162,6 +162,7 @@ Between this and the next session the events of the 'Cracks through the Mask' an
 
 ## Session 15
 (Without Kenny)
+
 This session we start with the party recuperating after the fight with Pascal-Felipe, as Pandora sneaks into the camp to sow some mischief, she notices the wounded and even recognizes some of the people present. Not much later Pandora joins the party as Arneal returns wounded, urging them to head to Maplehorn immediately.
 
 Maplehorn lays in a swamp and most of the construction is built in the water using wooden supports. The village itself is nothing special, a handful houses scattered around the main road, with the one notable exception of a pristine hotel in the middle of Maplehorn. 
