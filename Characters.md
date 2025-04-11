@@ -18,16 +18,27 @@ Sergant of the Ivory dominion.
 
 ![Finkas Leafpot](https://github.com/user-attachments/assets/1bf8dc29-cb5f-40c2-86de-4cca0470d431)
 
-## The Ivory Might
-(??/??)
+## Merith, The Ivory Might
+(She/They)
 
 The Blue dragonborn lady, her right arm is a mechanical wonder.
 Maybe a General of the Ivory dominion?
+Has some connection to Faena, the Hunt incarnate.
 
 Temporary Art, Mix the two below
 
 ![60e6c7bd-f2f4-4056-905f-b5497d3c13af](https://github.com/user-attachments/assets/13eebb6a-d42c-437f-aa8a-43d263d9a012)
 ![6bb15c1156d2b0da0d0df34a5d7675fa](https://github.com/user-attachments/assets/f722603a-e755-42ed-80c8-11d3e7750895)
+## Faena
+The hunt Incarnate. 
+![Faena 1](https://github.com/user-attachments/assets/701a723e-78ed-4b5e-bc18-67f31b715c97)
+
+## Pascal-Felipe
+Paladin to the Aspect of Pride.
+Golden knight of the Brightstrider Dominion. Has direct beef with Noon. Wants something from Akira and had acquired a relic relating to Akiras past. 
+
+![image](https://github.com/user-attachments/assets/c9f2e257-7ac8-4de1-8c9a-8660d9763051)
+
 
 ## Guldur Keteeruae
 (He/Him)
