@@ -182,3 +182,28 @@ Gawaine had his hearing with the witch and appeased her with kindly acts. The pa
 Our heroes are faced with a choice, either stay in their safe hotel and wait out the storm or venture outside into the dangerous weather and try to help the villagers, as many houses collapse and are destroyed by the storms influence. Eventually the party gathers in the town hall, the sturdiest building in Maplehorn. There with the rest of the village, they have to form a plan to escape this perilous situation. 
 
 Meanwhile Sasha recognizes the arcana and the potential of this storm. It is a storm of undeath. With some protective wards from his friends he ventures outside in an attempt to catch green lightning in a bottle. After the initial harrowing attempt failed and left Sasha half dead in the mud, he decides to try again, this time successfully catching an 'Essence of Undeath'. 
+
+## Session 17
+(Missing Mik and Ghost, additionally its the devilish Easter Weekend so everyone was kinda out of it)
+
+As the session starts Carmelio hears a voice, something stirs within him, that entity seems to be waking up. A short and confusing conversation reveals that the entity speaks common, with a notable but unknown accent and is confused about the current situation, saying it does not recognize nor has it created Carmelio.
+
+Noon receives her armor from the blacksmith.
+
+While there are roughly 50 villagers of all age groups are present in the town hall Akira sees many more people here, not yet realizing she is seeing the spirits of the dead. 
+
+A courier enters the town hall, completely drenched by the storm that is raging outside. Apparently the courier is hurt quite badly, but before he collapses he tells the assembly that the edge of the storm is not far and that they could reach it if they make a run for it. 
+
+After some discussion and inspecting the strength of the building, the party decides to hunker down in the town hall and focus on keeping the building intact. Soon the undead stir outside as 5 powerful undead start attacking the town hall. It becomes clear that the undead can sense the living and start trying to break down the doors. As an offensive countermeasure the party moves to open the doors and fight them in the doorway. Nailo fires of powerful lightning bolts, as Akira and Noon step outside to keep the undead from moving into the building. Akira makes use of her new blade and shows off her amazing swordsmanship, as Noon utilizes a new magical ability, forming a dense blizzard around her. With two powerful strikes Noon destroys one of the undead, a cervitaur-zombie. In that fight however, both Akira and Noon get hurt very badly and Noon gets cursed by the undead cervitaur. 
+
+Most of the undead are defeated using good party tactics and the doors are closed again, shielding everyone from the storms influence. Mask continues to coordinate the villagers and after 5 hours they finally outlast the storm, the town hall, mostly, still intact. 
+
+Akira is holding Noon ever since she dragged the very injured tabaxi back inside. Their wounds are partially mended. After the worst is over Mask joins them, carefully putting one hand on each of them, staying with them. Akira tells Mask about the spirits that she is seeing, as the spirit of the undead cerivtaur sits with her and communicates that he is sorry. Akira can ascertain that he is from her own tribe and likely a trans-man as her tribe consists only of women. However his story and how he ended up in this swamp remains a mystery. Mask makes note of that ability, already sensing it is something very special, but needing to research the details later. The spirits fade as the storm ends.
+
+Nailo and Vhaerun talk about what just transpired and about their fears regarding the war in penumbra. In that conversation Vhaerun takes Nailos hand to comfort him, but keeps it there after the moment has passed. They address their handholding briefly, but both seem to be enjoying it. **Nailo makes the decision to go to Menzo next.**
+
+Ivory observes the two drow for a moment, looking at the wooden doll in his hands. Envy and longing nesting in his heart, but he just currently cant fully trust Arkus intentions. He does not know what is going on with the golden tiefling.
+
+Finally Reverie uses the Sea of knowledge after talking with carmelio about the voice he has heard, trying to find out what the relationship between Carmelio and that entity is. She sees Percival Mourningbloom and a team of wizards trying to install a strange runestone into carmelios still lifeless body, but that specific operation fails. Unbeknownst to anyone, the runestone imprinted on the inside of Carmelios primordial engine, forming some sort of bond with that entity. It turns out Carmelio contains part of that entity within himself, making him, in some sense, part of that entity.
+
+As the session draws to a close, a group of Stormchasers, armed with various weapons and large backpacks, can be seen entering the village. In their group a young owlin scribe with many books seemingly documenting the storm and its effects. Additionally Faena has somehow joined the group and is trying to keep a low profile until she has identified her exact marks. 
