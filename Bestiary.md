@@ -56,3 +56,14 @@ What is known is that these creatures are attracted to death, they will appear i
 The only upside is that they do not seem to care or even notice living things, they do not hunt or really react to anything. While these apparitions are deeply unsettling they are easily avoided.
 
 Deathwalkers were most recently spotted on the fields in front of Menzoberranzan, foreshadowing mass death of the war between Shadown and Light.
+
+# Maplehorn
+The swampy areas in which a powerful witch resides. Storms of undeath appear in this area. 
+## Wraiths
+Wraiths can appear when a vengeful spirit cannot find rest. They contain a mix of corporeal elements and spectral elements, but are mostly considered to be a spirit. Humanoids that die near a wraith might be entrapped by the foul spirit and rise as specters bound to the wraith's sinister will.
+![image](https://github.com/user-attachments/assets/a3ffea81-21b5-47b5-97bd-c13043344463)
+
+## Revenant
+A revenant is a very powerful type of undead. It takes the form of the warrior or mage that has died. Revenants are usually created by some form of necromantic energy and do not appear 'naturally' whatever that means in these times. 
+![image](https://github.com/user-attachments/assets/310ba977-c5bf-4784-a3d9-e722e94887b0)
+
