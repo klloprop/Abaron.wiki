@@ -76,6 +76,19 @@ Something tells me the first fey will either cause or at least be around to witn
 For now I will keep to myself, my brethren terrify me.
 
 
+# The brief Age of Dragons
+
+The dragons arrived soon after the first fey. Bringing with them draconic power. Amongst the most powerful dragons were the Warden Dragons. Powerful beings with a pure draconic essence at their heart. These powerful, sometimes god-like, beings formed hoards out of people, drawing their power from the same. 
+
+For a time all sorts of communities, fey, human, draconic and mixed formed around the warden dragons. It was as prosperous time of progress and happy lives. Of course war, especially for the Knight dragons was a common occurance. The humans dont remember, but they call their warriors knights because that was the name of the first martial warden dragons.
+It is even speculated that Aliana received some of her most powerful secrets from a Magus dragon and was possibly even supposed to be that warden dragons successor.
+
+Then the Emerald Grove burned in Alianas primordial flames and the Nameless king struck down most humans. The humans subsequently started forming stronger communities of their own, the so called dominions. Over many hundred years they grew and still many fey and draconics ignored the humanoid presence, seening them as nothing more than short lived ambitious creatures.
+
+Their pride would be, in part, their downfall. It is unclear to me what prompted this, but the Dominions, specifically the Brightstriders started hunting the dragons and a war of worlds ravaged the lands for many years. Despite the warden dragons immense power, they did not form a united front and their communities were taken out one by one. Eventually as the war dragged on the Warden Dragons started vanishing. Nobody knows to where. Maybe they left for their homes? Whereever that may be.
+
+Today the draconics, lesser dragons and Warden dragons, are at most a faint memory. Future Generations might forget about them all together. I will carry their story at least. 
+
 
 
 
