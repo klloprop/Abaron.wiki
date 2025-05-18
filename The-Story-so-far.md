@@ -212,6 +212,7 @@ As the session draws to a close, a group of Stormchasers, armed with various wea
 
 ## Session 18
 (Without Kenny, Mik showed up later)
+
 After the necrotic storm has passed many small orbs of residual necrotic energy float around the swamp, which draw many fey here. As the party finally leaves the town hall they witness a very rare occasion, hundreds of fey feeding on magic, a phenomenon that had not occurred in the last 6 years.
 
 Reverie wakes in Carmelios arms after exerting herself with a use of the sea of knowledge. They talk about being more careful with her powers and that Carmelio could potentially be an anchor for Reverie when she uses the Sea of knowledge.
