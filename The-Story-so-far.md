@@ -211,6 +211,24 @@ Finally Reverie uses the Sea of knowledge after talking with carmelio about the 
 As the session draws to a close, a group of Stormchasers, armed with various weapons and large backpacks, can be seen entering the village. In their group a young owlin scribe with many books seemingly documenting the storm and its effects. Additionally Faena has somehow joined the group and is trying to keep a low profile until she has identified her exact marks. 
 
 ## Session 18
-Fey come to the village
-Reverie wakes in Carmelios arms
-Mask gets punched by Faena
+(Without Kenny, Mik showed up later)
+After the necrotic storm has passed many small orbs of residual necrotic energy float around the swamp, which draw many fey here. As the party finally leaves the town hall they witness a very rare occasion, hundreds of fey feeding on magic, a phenomenon that had not occurred in the last 6 years.
+
+Reverie wakes in Carmelios arms after exerting herself with a use of the sea of knowledge. They talk about being more careful with her powers and that Carmelio could potentially be an anchor for Reverie when she uses the Sea of knowledge.
+
+In the new day Reverie uses the Sea of knowledge to inquire about her parents, finding out that the Study grounds is some weird multi-dimensional place and also a prison. Build like the legendary panopticon this prison is weird and alien, additionally much magic flows through this place. Reverie sees her parents navigate the prison and eventually free a person from it, afterwards the vision cuts out.
+
+Akira makes contact with dead cervitaur and eventually buries his remains. Additionally Akira and Noon finally have a hard talk about Noons past.
+Mask cures Noons curse.
+
+Nailo has another conversation with Vhaerun, in which he realizes he will go back to Penumbra, he needs to be with his family and needs to help with the war efforts in any way he can.
+
+Arkus starts growing, slowly regaining control over his body and has a lengthy conversation with Ivory about very important things.
+
+Pandora shows up at the old Bakery inquiring about their previous life and about their sister, learning she was the witches apprentice and that the witch is responsible for her sisters death. She was believed dead as well.
+
+Just before Reverie goes to sleep for the night Aaron calls her and the pair share a short and sweet conversation.
+
+In the evening Mask leaves the group to research spells and to find more information about Akiras sudden abilities. She eventually learns that Akira is something called 'Spiritbound'. Before she can head back to the group to share her insights, she is cornered by a dark skinned fey called Faena. Faena quickly makes it clear in no uncertain terms that she is here to kill Mask and all of their friends. After a short conversation mask gets punched, but finds out that Faena is likely scared of the witches influence in Maplehorn, prompting Faena to try to drive the group out of the village.
+
+After Mask shares what has happened with the group, they decide to stay the night and decide on further action in the morning.
