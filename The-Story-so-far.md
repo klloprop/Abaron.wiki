@@ -209,3 +209,8 @@ Reverie has a brief conversation with Aaron via their telepathic earrings. It tu
 Finally Reverie uses the Sea of knowledge after talking with carmelio about the voice he has heard, trying to find out what the relationship between Carmelio and that entity is. She sees Percival Mourningbloom and a team of wizards trying to install a strange runestone into carmelios still lifeless body, but that specific operation fails. Unbeknownst to anyone, the runestone imprinted on the inside of Carmelios primordial engine, forming some sort of bond with that entity. It turns out Carmelio contains part of that entity within himself, making him, in some sense, part of that entity.
 
 As the session draws to a close, a group of Stormchasers, armed with various weapons and large backpacks, can be seen entering the village. In their group a young owlin scribe with many books seemingly documenting the storm and its effects. Additionally Faena has somehow joined the group and is trying to keep a low profile until she has identified her exact marks. 
+
+## Session 18
+Fey come to the village
+Reverie wakes in Carmelios arms
+Mask gets punched by Faena
