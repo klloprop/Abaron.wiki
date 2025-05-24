@@ -1,4 +1,8 @@
 # General Cast
+## Ivory Westways
+
+Rogueish close friend to Arkus. Silver Tiefling.
+
 ## Vhaerun 
 (He/Him)
 
@@ -119,6 +123,13 @@ Aspect of Eternal fight
 Partnered with Sir Scrungle his loyal steed.
 
 ![Sir Scrungle](https://github.com/user-attachments/assets/192e4632-fddc-4024-8866-48b4d0fd78be)
+
+## Dorchiot
+Golden Knight of the Brightstrider Dominion.
+
+![Dochirot](https://github.com/user-attachments/assets/f847add1-31d5-4a52-b881-eecf6b726969)
+
+
 
 # Starwielders
 
