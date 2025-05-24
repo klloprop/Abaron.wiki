@@ -108,11 +108,12 @@ The elder knight of the Brightstrider Dominon and therefore leader of the same.
 
 Aspect of the Golden Light and Justice.
 
-![[Lionell, Bringer of Justice.png]]
+![Lionell, Bringer of Justice](https://github.com/user-attachments/assets/1fe8aa0d-e8e0-4767-b1e7-2084018789bd)
+
 
 And his companion: Volnescend, Grace of Kings, Last of the Dragonkind
 
-![[Volnescend, Grace of Kings, Last of the Dragonkind.png]]
+![Volnescend, Grace of Kings, Last of the Dragonkind](https://github.com/user-attachments/assets/655d4cf5-647f-42b6-8515-1301e69bf1be)
 
 ## Hallorn The Faceless
 
@@ -120,11 +121,11 @@ Golden Knight of the Brightstrider Dominon
 
 Aspect of Eternal fight
 
-![[Hallorn, the Faceless.png]]
+![Hallorn, the Faceless](https://github.com/user-attachments/assets/19866ed2-189f-4ec2-a959-c7ddfc6ea1fe)
 
 Partnered with Sir Scrungle his loyal steed.
 
-![[Sir Scrungle.png]]
+![Sir Scrungle](https://github.com/user-attachments/assets/192e4632-fddc-4024-8866-48b4d0fd78be)
 
 # Brightstriders
 
