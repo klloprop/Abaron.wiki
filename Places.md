@@ -83,6 +83,7 @@ Before the events of Session 19 the Witch Alecto La Croix has resided here, maki
 After a devastating necrotic storm the Witch left for, as of yet, unknown reasons. 
 
 Inspiration:
+
 ![Maplehorn 2](https://github.com/user-attachments/assets/db7051d4-901b-4eec-b92a-cf1f2a1e4094)
 
 ## Ramshorn Area
