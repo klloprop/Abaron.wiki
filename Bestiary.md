@@ -67,3 +67,20 @@ Wraiths can appear when a vengeful spirit cannot find rest. They contain a mix o
 A revenant is a very powerful type of undead. It takes the form of the warrior or mage that has died. Revenants are usually created by some form of necromantic energy and do not appear 'naturally' whatever that means in these times. 
 ![image](https://github.com/user-attachments/assets/310ba977-c5bf-4784-a3d9-e722e94887b0)
 
+## Sailsnail
+
+Like a floating beacon of light the snail is carried by the currents of wind and waft. Where other creatures are skulking through the dark or developed highly sensitive eyes in order to make use of the fainting light of their realm this tiny slimy critter brings its own glaring solution. Most predators try to avoid any confrontation with the gently hovering gastropod, as they know too well that a startled sail snail is more than capable of defending itself - although popping tis acidic antennae renders the blinding creature nearly immobile and bound to the ground for quite a considerable amount of time.
+
+![sailsnail_art](https://github.com/user-attachments/assets/6571d0b8-ec3d-4197-9aa5-2b2b69b7bdb3)
+
+## Deer-Skulled Penguin Bat
+
+Nothing fills the heart of a lost wanderer with more fear than a deer-skulled penguin bats eerily clicking chatter breaking the uncanncy silence in the swamp. While its appearance is bizzare per se, it surely isn't the most remarkable trait of this peculiar creature. Instead of ears, it developed unusual sensory organs crowning the flightless bats compact body. These antler-like extensions not only react highly sensitive to any movement and double as effective weapons: ultimately sealing the fate of a potential victim, they also convey its exact location to all closely roaming deer-skulled penguin bats. Since this sinister critter prefers to hun in packs, escaping proves to be nearly impossible once detected...
+
+![deerskulledpenguinbat_art](https://github.com/user-attachments/assets/c092a39e-c688-4a77-baef-22a0eb96610d)
+
+## Flutterlein
+
+The strange and surprisingly resilient flutterlein has the fascinating ability to optically morph into any mushroom. Usually spending tis day idly lurking, this highly poisonous creature devours passing prey such as wandering bloodroaches or heedless snifflewhifflings. Thanks to its ability to fly, the flutterlein can easily change its place or maneuver in battles. While a flutterlein doesn't expose its disguise voluntarily, it is not afraid to ferociously attack anyone deluded enough to touch it after mistaking it for a rare mushroom.
+
+![flutterlein_art](https://github.com/user-attachments/assets/0e420d06-0590-4b4b-9988-3a92bf0b9161)
