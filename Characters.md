@@ -102,6 +102,10 @@ Has been close to Summer Afternoon (Noon), but their exact history remains a sec
 
 ![67c7bd9aa21527fc5e08340f3b5a285ccec28ba2_hq](https://github.com/user-attachments/assets/42096aed-6dc2-4205-ad45-92aa2b74b133)
 
+Partnered with Lanost, a Goldwing.
+
+![Lanost](https://github.com/user-attachments/assets/8cec83a3-eeb5-4e4d-9cf3-4ddc7ff42c30)
+
 ## Lionell, Bringer of Justice
 
 The elder knight of the Brightstrider Dominon and therefore leader of the same.
