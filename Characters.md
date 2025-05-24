@@ -122,3 +122,4 @@ As so often the fey show us what magic is truly capable of, so has Moffolistril 
 The mysterious rapier wielding partner to Moffolistril, showing a kinder connection to mortals.
 ![Vanulloth](https://github.com/user-attachments/assets/66262f41-5d91-4633-9b40-131219b670f7)
 
+# Brightstriders
