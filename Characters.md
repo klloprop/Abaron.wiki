@@ -3,6 +3,9 @@
 
 Rogueish close friend to Arkus. Silver Tiefling.
 
+![Pasted image 20250524221158](https://github.com/user-attachments/assets/6354fa50-c5f4-49f6-87b8-a5f2f36ccdcd)
+
+
 ## Vhaerun 
 (He/Him)
 
@@ -124,11 +127,6 @@ Partnered with Sir Scrungle his loyal steed.
 
 ![Sir Scrungle](https://github.com/user-attachments/assets/192e4632-fddc-4024-8866-48b4d0fd78be)
 
-## Dorchiot
-Golden Knight of the Brightstrider Dominion.
-
-![Dochirot](https://github.com/user-attachments/assets/f847add1-31d5-4a52-b881-eecf6b726969)
-
 
 
 # Starwielders
@@ -162,6 +160,15 @@ Temporary Art, Mix the two below
 
 ![60e6c7bd-f2f4-4056-905f-b5497d3c13af](https://github.com/user-attachments/assets/13eebb6a-d42c-437f-aa8a-43d263d9a012)
 ![6bb15c1156d2b0da0d0df34a5d7675fa](https://github.com/user-attachments/assets/f722603a-e755-42ed-80c8-11d3e7750895)
+
+## Dorchiot
+Knight of the Ivory Dominion.
+
+Ambassador and socialite, one of the many 'problem solvers' of the dominion.
+
+![Dochirot](https://github.com/user-attachments/assets/f847add1-31d5-4a52-b881-eecf6b726969)
+
+
 
 # The Fey
 
