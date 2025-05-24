@@ -76,13 +76,12 @@ Human Version
 ![image](https://github.com/user-attachments/assets/89103f17-bc5b-464c-a538-a9c9bb5b6447)
 
 # Characters in Raphia
-## Raphias Most Wanted
-### Shuni Twinband
+## Shuni Twinband
 (She/They)
 Part of the infamous "terrorist" duo in Raphia. 
 
 An orc artificer... more could be learned here. 
-### Lucius
+## Lucius
 (He/They)
 Part of the infamous "terrorist" duo in Raphia. 
 
@@ -109,8 +108,7 @@ A Sunchaser moth that landed in Gawaines hair and graciously was brought to the 
 ![sunchasermoth_art](https://github.com/user-attachments/assets/8a00925c-7ecd-446e-ad50-4be10bbfd96e)
 
 
-## The Fey beneath Raphia
-### Moffolistril
+## Moffolistril
 (She/Her)
 
 Currently residing in the caves below Ai´ruma. Moffolistril is building an army of giant scrap automatons that possess the ability to transform, in order to invade Raphia to eliminate the careless progress that pervades Raphia.
@@ -118,7 +116,7 @@ Currently residing in the caves below Ai´ruma. Moffolistril is building an army
 As so often the fey show us what magic is truly capable of, so has Moffolistril shown unprecedented magic in controlling automatons fully and completely. A new kind of magic? Metallurgy? 
 ![Moffolistril](https://github.com/user-attachments/assets/bd8cfe82-11c1-4236-9e2e-b9162ec40a77)
 
-### Vanulloth
+## Vanulloth
 (He/They)
 
 The mysterious rapier wielding partner to Moffolistril, showing a kinder connection to mortals.
