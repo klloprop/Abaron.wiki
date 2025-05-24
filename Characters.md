@@ -33,23 +33,6 @@ Temporary Art, Mix the two below
 The hunt Incarnate. 
 ![Faena 1](https://github.com/user-attachments/assets/701a723e-78ed-4b5e-bc18-67f31b715c97)
 
-## Pascal-Felipe
-Paladin to the Aspect of Pride.
-Golden knight of the Brightstrider Dominion. Has direct beef with Noon. Wants something from Akira and had acquired a relic relating to Akiras past. 
-
-![image](https://github.com/user-attachments/assets/c9f2e257-7ac8-4de1-8c9a-8660d9763051)
-
-
-## Guldur Keteeruae
-(He/Him)
-
-A drow Golden Knight, seemingly having fallen in the ranks recently due to some unknown event.
-
-Has helped the party escape the Head Quarters of the Brightstriders and covered for the party.
-
-Has been close to Summer Afternoon (Noon), but their exact history remains a secret.
-
-![67c7bd9aa21527fc5e08340f3b5a285ccec28ba2_hq](https://github.com/user-attachments/assets/42096aed-6dc2-4205-ad45-92aa2b74b133)
 
 ## Aaron Vaelarion 
 (He/Him)
@@ -123,3 +106,48 @@ The mysterious rapier wielding partner to Moffolistril, showing a kinder connect
 ![Vanulloth](https://github.com/user-attachments/assets/66262f41-5d91-4633-9b40-131219b670f7)
 
 # Brightstriders
+
+## Pascal-Felipe
+Paladin to the Aspect of Pride.
+Golden knight of the Brightstrider Dominion. Has direct beef with Noon. Wants something from Akira and had acquired a relic relating to Akiras past. 
+
+![image](https://github.com/user-attachments/assets/c9f2e257-7ac8-4de1-8c9a-8660d9763051)
+
+## Guldur Keteeruae
+(He/Him)
+
+A drow Golden Knight, seemingly having fallen in the ranks recently due to some unknown event.
+
+Has helped the party escape the Head Quarters of the Brightstriders and covered for the party.
+
+Has been close to Summer Afternoon (Noon), but their exact history remains a secret.
+
+![67c7bd9aa21527fc5e08340f3b5a285ccec28ba2_hq](https://github.com/user-attachments/assets/42096aed-6dc2-4205-ad45-92aa2b74b133)
+
+## Lionell, Bringer of Justice
+
+The elder knight of the Brightstrider Dominon and therefore leader of the same.
+
+Aspect of the Golden Light and Justice.
+
+![[Lionell, Bringer of Justice.png]]
+
+And his companion: Volnescend, Grace of Kings, Last of the Dragonkind
+
+![[Volnescend, Grace of Kings, Last of the Dragonkind.png]]
+
+## Hallorn The Faceless
+
+Golden Knight of the Brightstrider Dominon
+
+Aspect of Eternal fight
+
+![[Hallorn, the Faceless.png]]
+
+Partnered with Sir Scrungle his loyal steed.
+
+![[Sir Scrungle.png]]
+
+# Brightstriders
+
+# Members of the Ivory Dominion
