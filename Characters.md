@@ -12,13 +12,6 @@ A mysterious drow with some connection to our prince of the Penumbra Nailo.
 The Tabaxi that held the speech in Session 1 in Narthwith. Whistleblower of the Starwielder dominion.
 
 
-## Aaron Vaelarion 
-(He/Him)
-
-A Starwielder Mage that shares a past with Reverie, currently studying strange automatons below Raphia. 
-
-![41e23975fb206da969f6f75109c0d86f](https://github.com/user-attachments/assets/868a3d94-54e2-4c8d-a88d-5939b8d2b685)
-
 ## Arnael Gleamlight
 (He/Him)
 
@@ -127,7 +120,16 @@ Partnered with Sir Scrungle his loyal steed.
 
 ![Sir Scrungle](https://github.com/user-attachments/assets/192e4632-fddc-4024-8866-48b4d0fd78be)
 
-# Brightstriders
+# Starwielders
+
+
+## Aaron Vaelarion 
+(He/Him)
+
+A Starwielder Mage that shares a past with Reverie, currently studying strange automatons below Raphia. 
+
+![41e23975fb206da969f6f75109c0d86f](https://github.com/user-attachments/assets/868a3d94-54e2-4c8d-a88d-5939b8d2b685)
+
 
 # Members of the Ivory Dominion
 
