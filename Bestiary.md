@@ -75,7 +75,7 @@ Like a floating beacon of light the snail is carried by the currents of wind and
 
 ## Deer-Skulled Penguin Bat
 
-Nothing fills the heart of a lost wanderer with more fear than a deer-skulled penguin bats eerily clicking chatter breaking the uncanncy silence in the swamp. While its appearance is bizzare per se, it surely isn't the most remarkable trait of this peculiar creature. Instead of ears, it developed unusual sensory organs crowning the flightless bats compact body. These antler-like extensions not only react highly sensitive to any movement and double as effective weapons: ultimately sealing the fate of a potential victim, they also convey its exact location to all closely roaming deer-skulled penguin bats. Since this sinister critter prefers to hun in packs, escaping proves to be nearly impossible once detected...
+Nothing fills the heart of a lost wanderer with more fear than a deer-skulled penguin bats eerily clicking chatter breaking the uncanncy silence in the swamp. While its appearance is bizzare per se, it surely isn't the most remarkable trait of this peculiar creature. Instead of ears, it developed unusual sensory organs crowning the flightless bats compact body. These antler-like extensions not only react highly sensitive to any movement and double as effective weapons: ultimately sealing the fate of a potential victim, they also convey its exact location to all closely roaming deer-skulled penguin bats. Since this sinister critter prefers to hun in packs, escaping proves to be nearly impossible once detected... at least if they are hungry.
 
 ![deerskulledpenguinbat_art](https://github.com/user-attachments/assets/c092a39e-c688-4a77-baef-22a0eb96610d)
 
