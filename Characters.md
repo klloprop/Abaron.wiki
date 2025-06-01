@@ -36,6 +36,10 @@ Human Version
 
 ![image](https://github.com/user-attachments/assets/89103f17-bc5b-464c-a538-a9c9bb5b6447)
 
+# Characters in Aneridge
+## Sasha and Wu
+These husbands run the bakery 'The Bun Boutique' and have helped the party escape a brightstrider footchase.
+
 # Characters in Raphia
 ## Shuni Twinband
 (She/They)
