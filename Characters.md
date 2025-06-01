@@ -128,6 +128,7 @@ Aspect of Eternal fight
 ![Hallorn, the Faceless](https://github.com/user-attachments/assets/19866ed2-189f-4ec2-a959-c7ddfc6ea1fe)
 
 Partnered with Sir Scrungle his loyal steed.
+The party has learned that Sir Scrungle is an Apex predator of the abyss and has the ability to smell the arcane.
 
 ![Sir Scrungle](https://github.com/user-attachments/assets/192e4632-fddc-4024-8866-48b4d0fd78be)
 
