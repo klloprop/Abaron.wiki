@@ -102,8 +102,9 @@ A well known and beloved red tiefling warlock. Considered to be the most powerfu
 
 ## Prince Nailo Abraxas Nashira
 You know him. You love him. Our little wet cat Nailo, oldest biological child of the quad and Prince of Penumbra.
+
 ## Astraea
-Taking after her mother, Astraea has already shown a great aptitude for the arcane, following in Xias footsteps. She follows her mother into the field to continue her studies as well as to gather experience.
+Taking after her mother, Astraea has already shown a great aptitude for the arcane. The 19 year old red tiefling follows her mother into the field to continue her studies as well as to apply what she has learned.
 
 ![Pasted image 20250525191540](https://github.com/user-attachments/assets/690a1ed6-c53a-4964-b63c-4869030313df)
 
