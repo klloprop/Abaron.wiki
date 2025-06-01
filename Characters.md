@@ -87,6 +87,30 @@ As so often the fey show us what magic is truly capable of, so has Moffolistril 
 The mysterious rapier wielding partner to Moffolistril, showing a kinder connection to mortals.
 ![Vanulloth](https://github.com/user-attachments/assets/66262f41-5d91-4633-9b40-131219b670f7)
 
+# Penumbras Royal Family
+Nailos family, its big.
+## King Melani 'Mel' Nashira
+Primordial Mage and King of Penumbra. A well respected leader, a well versed socialite with a cunning eye and a powerful adversary in battle. Mel has fought his way to the top and has brought Penumbra into a state of relative wealth... until his son was tricked and the Brightstriders took hold in the underground. 
+## Malacoda 'Mala'
+A pure blood demon and a generally unsettling fellow. Mala had a dark and mostly unknown upbringing. Apparently he had some involvement in the bloodwar that rages between the demons and the devils below Umbra. 
+## Percy
+A paladin and leader of the Shadowguard, Percy is a gently and quiet character. Best to avoid his wrath in battle. 
+## Xia Lueur
+A well known and beloved red tiefling warlock. Considered to be the most powerful wielder of the arcane within Penumbra and wife to the quad(tm).
+## Prince Nailo Abraxas Nashira
+You know him. You love him. Our little wet cat Nailo, oldest biological child of the quad and Prince of Penumbra.
+## Astraea
+Taking after her mother, Astraea has already shown a great aptitude for the arcane, following in Xias footsteps. She follows her mother into the field to continue her studies as well as to gather experience.
+## Aeron
+Hungry for action and to proof himself in the field, to follow his older brother Nailos footsteps, Aeron a 18 year old demon, managed to get posted to Aneridge under his Mothers supervision, collection information about the Brightstriders.
+## Lucian
+Teenager, demon and troublemaker of the family. Around 15 years of age.
+## Micarnan
+A adolescent drow, around 11 years old.
+## Emiko
+A young drow around the age of 8.
+## Calliope
+A demon toddler and the youngest addition to the family.
 # Brightstriders
 
 ## Pascal-Felipe
