@@ -97,12 +97,21 @@ A pure blood demon and a generally unsettling fellow. Mala had a dark and mostly
 A paladin and leader of the Shadowguard, Percy is a gently and quiet character. Best to avoid his wrath in battle. 
 ## Xia Lueur
 A well known and beloved red tiefling warlock. Considered to be the most powerful wielder of the arcane within Penumbra and wife to the quad(tm).
+
+![Xia](https://github.com/user-attachments/assets/eb2c1981-e42f-4944-b3dc-7686a8146385)
+
 ## Prince Nailo Abraxas Nashira
 You know him. You love him. Our little wet cat Nailo, oldest biological child of the quad and Prince of Penumbra.
 ## Astraea
 Taking after her mother, Astraea has already shown a great aptitude for the arcane, following in Xias footsteps. She follows her mother into the field to continue her studies as well as to gather experience.
+
+![Pasted image 20250525191540](https://github.com/user-attachments/assets/690a1ed6-c53a-4964-b63c-4869030313df)
+
 ## Aeron
 Hungry for action and to proof himself in the field, to follow his older brother Nailos footsteps, Aeron a 18 year old demon, managed to get posted to Aneridge under his Mothers supervision, collection information about the Brightstriders.
+
+![Pasted image 20250525191531](https://github.com/user-attachments/assets/a3af6184-8d53-4a45-b234-812806fa6439)
+
 ## Lucian
 Teenager, demon and troublemaker of the family. Around 15 years of age.
 ## Micarnan
