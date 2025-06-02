@@ -263,5 +263,42 @@ Xia leads the party through a small hidden portal in the basement, which connect
 
 The sessions ends as the party is in the apartment and Nailo has received a orb of scrying, allowing him to talk safely to his dads.
 
+Session 21
+(Without Mik, Kenny and Ghost)
+
+Start in apartment
+SOK Reverie to find out about Elder knights return
+Elder knight and someone from the starwielders talk
+Technomancy and recruits in the Citadel
+Reverie tries to contact Aaron but the Earring breaks and a black oil like substance is revealed
+Reverie tries to go into the SOK again but is stopped by Carmelio and the rest of the party
+Eventually reverie breaks down
+Noon notices black liquid running down Reveries cheek, and in an attempt to dispel whatever presence is causing this noon uses their primordial magic to touch Reverie with everfrost
+
+Whatever plaqued the eladrin vanished and after a short while the exhaustion and cold got to Reverie...
+
+
+Nailo contacts his parents for a sweet reunion and learns that his father, Mel, is still confident this situation will turn to the best.
+Mala and percy are happy to see Nailo
+Nailo introduces Vhae and the parents have their reservations but especially Mel supports his sons young love
+Nailo brings up the witch and Percy leaves
+Mala reveals that the curse would have killed Nailo at birth, and to give the child a live Mala made a deal with the witch to shoulder halve of the curse himself, in return he gives up on the dream that people will accept him for what, for who he is.
+Mala reveals the same curse rests on him that rests on Nailo
+After Mel leaves to tend to the war, Mala reveals a secret plan to overwhelm the brightstriders by luring devils from the hells to Penumbra
+he does not share Mels confidence in a good ending.
+
+Xia break day
+
+Nailo Library
+Kiss
+
+Akira art shop
+Wes
+Fight
+Kiss
+
+Arneal, Pandora Faena
+
+
 
 
