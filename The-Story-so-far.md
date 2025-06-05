@@ -263,7 +263,8 @@ Xia leads the party through a small hidden portal in the basement, which connect
 
 The sessions ends as the party is in the apartment and Nailo has received a orb of scrying, allowing him to talk safely to his dads.
 
-Session 21
+## Session 21
+
 (Without Mik, Kenny and Ghost)
 
 Start in apartment
