@@ -24,3 +24,15 @@ The Ivory dominion governs the guilds, construction, mining, architecture, weapo
 They have their primary seat in Raphia.
 
 The Ivory dominion has secretly been building an armed force of automatons as part of the "First Generation". This armed force saw use in the Narthwith massacre. 
+
+--- 
+## Founders 
+
+Ai´ruma was the city where they rose to power.
+
+Aliana Starwielder, Human and Founder of the Starwielder Dominion
+She led the city in counsel with Turuk and Joras; eventually she achieves immortality
+
+Turuk Brightstrider, the law, a dwarven paladin that stood for moral and for the good in all of humanity; Founder of the Brightstrider Dominion
+
+Joras Ivory, the Order, a elven accountant that managed all trade, construction and relations; Founder of the Ivory Dominion
