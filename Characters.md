@@ -185,6 +185,12 @@ A Starwielder Mage that shares a past with Reverie, currently studying strange a
 
 # Members of the Ivory Dominion
 
+## Miria Paragon
+
+Also known as General Paragon. A prodigy Artificer and one of the lead figures in the mechanical revolution. She is always accompanied by her Golden Warden, a highly advanced Automaton that is somehow controlled by Miria. Miria carries a Arcane Annihilator that somehow can extract the arcane from creatures and the surrounding area, which she uses to fight. 
+
+![General Paragon](https://github.com/user-attachments/assets/1347ab92-0bfa-430e-b59f-3a3d5d522cd5)
+
 ## Finkas Leafpot
 (He/Him)
 
