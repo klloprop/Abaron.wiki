@@ -267,6 +267,8 @@ The sessions ends as the party is in the apartment and Nailo has received a orb 
 
 (Without Mik, Kenny and Ghost)
 
+We start in the safehouse apartment with Xia, Nailos siblings, Astrea and Aeron, and the commander of the Shadowguard, Kyordal Caulssinn. In this safe space Reverie uses the Sea of Knowledge to determine why the Elder knight returned to Aneridge now. This vision reveals that the Elder knight is in contact with some mage from the Starwielder dominion, they discuss the 'Ivory threat'. Upon the return of the Elder Knight, the former Golden General, Guldor Keetruae, returns to the Golden Knights to oversee the training of 
+
 Start in apartment
 SOK Reverie to find out about Elder knights return
 Elder knight and someone from the starwielders talk
@@ -300,6 +302,16 @@ Kiss
 
 Arneal, Pandora Faena
 
+## Session 22
+(With Everyone)
 
+Cold Open between Mavari and Ramira
+Reverie Fails SOK
+Noon and Carmelio Freak out
+Gawaine creates a level 2 spell in the library after researching the last few weeks news
+Nailo Vhaerun talk
+Fight Pandora, Arneal, Faena, Akira, Wes and General Paragon
 
+Akira Arneal and Wes return to the safehouse
+Pandora and Vesper retreat to a tavern.
 
