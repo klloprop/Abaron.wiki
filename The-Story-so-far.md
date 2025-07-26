@@ -332,3 +332,17 @@ This reveal causes Noon to recede in herself and have something akin to a panic 
 Pandora and Vesper are also drawn to the giant commotion in town. 
 
 The party manages with combined efforts to help Akira grab Pandora and get her to relative safety before anything horrible can happen. In the joint escape from the group as the alarm bells are rung, small, still mostly wooden, Arkus is snatched up by a griffin.
+
+## Session 24
+(Without Kenny, Mik)
+
+Timeskip everybody flees the scene.
+
+Arkus is carptured and brought to the golden nests, eventually to be placed in a cell.
+
+Everybody else gathers back at the safehouse and formulates a plan to free Arkus.
+Mask tells Akira she Spiritbound, which leads the party to going to the graveyard and questioning a dead brightstrider.
+
+Arkus is in the prison, he meets Dorchiot in the cell opposite his own. He learns that more Ivory dominion people have been imprisoned
+
+Level up twice.
