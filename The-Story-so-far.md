@@ -347,4 +347,29 @@ Here Akira promises to help the fallen brightstrider, by stealing and burying an
 Arkus is in the prison, he meets Dorchiot in the cell opposite his own. He learns that more Ivory dominion people have been imprisoned.
 Guldor visits Arkus, informing him that nobody else has been captured from his party. After they finished talking Guldor drops a bag containing the scraps that once made up Six, Arkus metal companion, together with some tool. Afterwards the paladin leaves. 
 
-Level up twice.
+Everyone Levels up twice.
+
+## Session 25
+(Without Mik)
+
+- cold open Carmelio graveyard
+- Back to the safehouse
+- illusions spells
+- Noon - Arneal talk
+- Wes - Akira goodbye
+- Reverie and Carmelio scene
+- Reverie SOK
+Carmelios original purpose
+- Carmelio questions life
+
+Queue heist
+- Ground level entrance through kitchens
+- Enter Main chamber without many issues, see Mavari and Ramira briefly
+- Deceive a group of recruits
+- Make their way up to the dormatories, Reverie and Akira flirt the group through a few paladins.
+- Upper Ring: Elven Fireflies security alarm, Sasha creates a magical solution to mark their presence to these fey. 
+- Lower Artifact Chamber: The group finds the door unlocked and the chamber beyond empty, then they are attacked by a stone effigy of a slain hydra. Sasha dissolves the heart artifact that animates that statue.
+
+- Dorchiot and Arkus manage to escape the cell, but they have triggered some silent alarm and now have to evade Hallorn, the faceless. 
+- to escape his wrath they crawl into a the small shaft that contains the alarm-bell rope
+- they climb down until the end, they step outside on the Upper Ring.
