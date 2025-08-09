@@ -89,7 +89,43 @@ Their pride would be, in part, their downfall. It is unclear to me what prompted
 
 Today the draconics, lesser dragons and Warden dragons alike, are at most a faint memory. Future Generations might forget about them all together. I will remember their story... at least. 
 
+# Love
 
+Love is a constant. 
 
+A driving force that has started and ended wars, that has created miracles and started travesties.  
+
+You have grown up to be the flame that churns the world, the ember that will ignite change.
+
+And as you have grown I have broken my own rules. 
+
+I joined you. I became a part of history. I stood next to you when no one else would. 
+
+That was our deal, the kings and mine. I do not heed his call or follow his orders, as long as I know my place. As long as I remained an observer, a chronologist. 
+Still I cannot bring myself to look at us and think I have made a mistake. 
+
+For her birthday I gave her a book. One of mine, one of the many, so she could write her own history. Not that she needs my help. I admire that about you, flame. 
+
+She is incredible. Beautiful and kind, an entrepreneur of her own species. Her drive is unlike any other. Hell, even the old Hunt, yes, even he could learn a thing or two. 
+
+A shame that my brethren, fail to see their beauty, that they see the mortals as lesser.
+
+But the thing I cannot help to admire is that you stick with me without any expectation even though I cannot even follow time the same way you do.
+I do look forward to the moment you met me for the first time. I wonder what I will say. 
+
+I would like to say that our future together is bright, but sadly I already know the end of our story. 
+
+Burn brightly my flame, my love. 
+
+--- 
+
+_Tattered pages follow until the ink becomes legible again. It seems a flame has touched upon this writing._
+
+Time flows unsteady. I return from the end only to the middle only to be thrust to the beginning again. I feel myself a restless traveler, a slave in the tides of time, accounting for changes in fate. 
+
+She once did that, but she is gone. 
+Still time shifts uneasy, it warps expectantly. I would blame the fates, would they still draw breath. 
+
+And then I feel her powers once more and I let myself be torn by that current, in the hope i will see her, but instead I see someone else _and a kiss_. Maybe this mockery is punishment, but one thing is sure. Somebody is tempting fate again.
 
 
