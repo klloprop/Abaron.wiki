@@ -156,5 +156,7 @@ Maybe the great ones created time to be rid of the titans. The past, so the pain
 Maybe one day I will be granted a glimpse beyond the great curtain of time.
 
 Are there even answers that can be captured by words?
+
 My hollow purpose continues until the last book.
+
 Amber to Ash.
