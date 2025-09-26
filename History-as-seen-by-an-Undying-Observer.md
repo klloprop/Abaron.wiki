@@ -128,4 +128,33 @@ Still time shifts uneasy, it warps expectantly. I would blame the fates, would t
 
 And then I feel her powers once more and I let myself be torn by that current, in the hope i will see her, but instead I see someone else _and a kiss_. Maybe this mockery is punishment, but one thing is sure. Somebody is tempting fate again.
 
+# Completed Books
 
+Another books has been filled. Another shelf completed. I wonder how much bigger this library will grow. 
+
+She is gone, I remain. Amber to Ash.
+
+So I follow my hollow purpose, for if I stop I surely will be lost. 
+
+Walking through the endless shelves in my archive I find myself reminiscing about the worlds beginning. I think about the great ones, about the fey, the horned and the dark, the mortals, celestials and the dragons.
+I wonder if the great ones left after the spark for this world had been ignited. A experiment in autonomy, perhaps? Maybe, they care a great deal.
+Of course the true age of this world remains a mystery even to me. I cannot arrive at a time before my brethren first arrived, but must that mean that a time before does not exist?
+
+Perhaps the primordials did create the world and all within.
+The stars bore the celestials, vast and infinite children. Ades formed them out of light in its own image. 
+The land brought forth humanity and mortality. A great creation. Urmis formed something new and fragile and found beauty in tranciense.
+The earth carved out of stone the deep dwellers, children of the depths. I've heard it said they are Nocros sacrifice. Born to bear the pain of this world. Others call them Nocros mockery. A jab at Urmis genius, a attempt to show humanities flaws.
+
+The dragons and us are travelers, nomads or settlers, depending on who you ask.
+
+All of this is clear, except for the final piece of the puzzle. 
+Titans.
+I have long yearned for answers. Were they a failed experiment? A earlier iteration? 
+All I could see were beings of enourmous beauty, long decayed by the greatest force of this world, time. Maybe they are older than time. 
+Maybe the great ones created time to be rid of the titans. The past, so the pain of existence will linger deep within? The present, so the prickle of time is always felt on the surface? The future, certainty that all is finite?
+
+Maybe one day I will be granted a glimpse beyond the great curtain of time.
+
+Are there even answers that can be captured by words?
+My hollow purpose continues until the last book.
+Amber to Ash.
