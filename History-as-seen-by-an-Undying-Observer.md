@@ -132,7 +132,7 @@ And then I feel her powers once more and I let myself be torn by that current, i
 
 Another books has been filled. Another shelf completed. I wonder how much bigger this library will grow. 
 
-She is gone, I remain. Amber to Ash.
+She is gone, I remain. Ember to Ash.
 
 So I follow my hollow purpose, for if I stop I surely will be lost. 
 
@@ -159,4 +159,4 @@ Are there even answers that can be captured by words?
 
 My hollow purpose continues until the last book.
 
-Amber to Ash.
+Ember to Ash.
