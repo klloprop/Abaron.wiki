@@ -395,3 +395,24 @@ A short but intense cold open has us following Ivory and how he stands in the ba
 The group manages to avoid the Brightstriders who are now swarming Aneridge. The party decides to lay low for a while, before returning to the safehouse, however, once they do return to the safehouse Brighstriders are swarming the streets and buildings, raiding them one by one. Deeming this situation as dangerous the party decides to skip the safehouse and pursue their other plan directly. They successfully leave Anderidge and make their way down to the Crossroads. Even as the Heroes approach the final stop before the Caverns they somehow manage to evade the Brightstriders detection, however, not without drawing suspicion. 
 
 The session ends with the party heading into the Caverns after many hours of travelling. 
+
+## Session 28
+Start on the edge of the caverns
+Dark souls tower and dreams
+green caves
+storm and big lizard
+dm dies
+## Session 29
+green caverns
+storm passes and the group has little downtime activities
+arkus prepares materials
+akira noon and mask interaction
+akira mask
+mask noon making a game 
+mask noon akira "family time"
+Statue/altar with items placed around
+revelation about soul crystals green crystals
+Group moves through the street, the street is repeating
+Noon opens the passage and connects with Nocros
+they continue into crystal caverns
+Troglogdytes attack.
