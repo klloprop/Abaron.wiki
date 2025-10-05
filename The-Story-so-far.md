@@ -397,19 +397,23 @@ The group manages to avoid the Brightstriders who are now swarming Aneridge. The
 The session ends with the party heading into the Caverns after many hours of travelling. 
 
 ## Session 28
-Start on the edge of the caverns
-Dark souls tower and dreams
-green caves
-storm and big lizard
-dm dies
+The party starts, having just stepped foot into the caverns, featureless grey caves leading slowly underground. 
+After hours of travel the slope of their current passage increases until it fades into stairs spiraling down on the outside of tower.
+At the foot of the tower they find a path that leads inside, to, what seems to be, a resting site. Trusting this welcome find the party decides to long rest here.
+
+During the rest small spirits watch over them...
+
+Refreshed the group continues their exploration, heading deeper into the caves. They come upon large caves filled with vegetation, fireflies and a large electrical lizard. Barely managing to find cover from a underground storm the party rests for a moment
+
+It appears  the Game master has died (/j) the session has been stopped. 
+
 ## Session 29
-green caverns
-storm passes and the group has little downtime activities
-arkus prepares materials
-akira noon and mask interaction
-akira mask
-mask noon making a game 
-mask noon akira "family time"
+Finishing their rest in a old workshop, Mask checks in on Akira. Akira is torn and distraught, being forced to leave her husband, Wes, behind once more. 
+Mask tries their best to cheer the cervitaur up but ultimately has little success. Looking for support Mask turns to Noon, who is in the process of designing a board game, apparently a well tested method to help clear Akiras mind. Mask is eventually invited for some quality "family time", as Noon put it and the trio continues to design a board game. 
+
+Arkus prepares some materials for a future automaton.
+
+After the storm has passed the group continues down the large green cave, quickly finding a altar to Nocros. While the primordial magic is 
 Statue/altar with items placed around
 revelation about soul crystals green crystals
 Group moves through the street, the street is repeating
