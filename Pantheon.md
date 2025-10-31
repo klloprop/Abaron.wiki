@@ -5,7 +5,11 @@ The Primordial Deities are
 - [Urmis, God of the Wild]() who governs the sky, surface and underground
 - [Nocros, God of the Deep]() who governs the underground, hells and abyss
 
-Nocros rules over the underground, the deep seas, everything waiting to be uncovered. Urmis rules over the surface, the ocean the forests, day and night, life and death. Ades rules over the cosmos, everything in the sky, the wind, the stars, over night and death, trickery and the great beyond.
+**Nocros** rules over the underground, the deep seas, everything waiting to be uncovered. 
+
+**Urmis** rules over the surface, the ocean the forests, day and night, life and death. 
+
+**Ades** rules over the cosmos, everything in the sky, the wind, the stars, over night and death, trickery and the great beyond.
 
 
 ## The aspects of primordial Gods
@@ -15,12 +19,8 @@ These primordial deities manifest locally in their various aspects. These are of
 
 While it is hard to describe what we call "the primordial gods" with words, they are very real and they influence the world constantly.
 
-While Wizards, Bards, Sorcerers and Druids (etc.) call upon the magic in the world and the leylines, no matter if there direct source are the stars, the roots or something else entirely, Clerics and Paladins draw their power from these primordial gods or an aspect of them. 
-This magic is called primordial magic. 
-
-The gods and their realms are heavily WIP, everything you read here may well be changed until the start of the campaign. If you wanna settle on a something for your character please contact me. 
-
-**NOTE**: This is what i think is cool, if you want to do something different with gods for your story/character please please let me know so we can make it work for everybody.
+Wizards, Bards, Sorcerers and all creeds of arcane magic call upon the weave ingrained in the leylines, permeating the lands. A druid might call upon the arcana in the roots, a wizard upon that in the very stars. 
+Clerics, Paladins and Warlocks draw their power directly from other beings... with or without their permission. The three primordial gods and their many aspects just happen to be a very plentiful source of power. Aptly named, their specific arcana is known as primordial arcana
 
 ---
 ## Ades, God of the Stars
@@ -40,6 +40,8 @@ Domains:
 - change
 
 ### Taeyar, God of Machines
+Aspect of Ades
+
 Another very new god, quickly gaining popularity.
 Taeyar is likely an aspect of Ades.
 
@@ -50,6 +52,35 @@ Domains:
 - Creation
 - Innovation
 - Change
+
+### Auris, God of Starlight
+Aspect of Ades
+
+Domains: 
+- Starlight
+- ???
+
+### Yatamanaa, God of ambivalence
+Aspect of Ades
+
+Domains:
+- believe
+- disbelieve
+- ambivalence
+- ???
+
+
+
+###  ?̧̧̟̱͉̭̞̻̹͈̠͍̙̀̐̈́̀̍̐̑̂͂ͩ̀́͂̕͜͟͞?̶_̧̯̱̩̞͎̖̠͙̑̓̆́̍̍̓̋̈́̊̄̎́̇ͬ͊́̂ͯ̌͊̔͘͜͡ͅ?̢̯̹̟̥̺̘̔ͦ̅͂̓͂̑́͋̄ͩ͟?̵̸̵̛͖̝̮͉̰̮̺̿̅́ͣ͋̅͐̍̀͠_̷̢͓͙͖̭ͩͩ͌́̔͢͠, God of the Unknown
+
+
+“The end of man is knowledge, but there is one thing he can't know. He can't know whether knowledge will save him or kill him. He will be killed, all right, but he can't know whether he is killed because of the knowledge which he has got or because of the knowledge which he hasn't got and which if he had it, would save him.” ~ Robert Penn Warren, All the Kings Men
+
+Domains:
+- Riddles
+- Mystery
+- Occult/Pagan
+- ???
 
 ___
 ## Urmis, God of the Wild
@@ -64,14 +95,42 @@ Domains:
 - family/love/bodily things
 
 ### Thundall, God of the Storm
+Aspect of Urmis
+
 A very new and upcoming god, but gaining followers and importance rapidly.
 Some theorize that Thundall is an aspect of Urmis.
+
 Domains:
 - Storm
 - Decay
 - Water/Ocean
 - Electricity
 - Destruction
+### Evena, Goddess of the Umbra
+Aspect of Urmis
+
+Domains:
+- hunt
+- moonlight
+- ???
+
+### Ixara, the Hearths Home
+Aspect of Urmis
+
+Domains:
+- family
+- home
+- ???
+
+### Oris, God of false light
+Aspect of Urmis
+
+Domains:
+- light 
+- death
+- illusion
+- ???
+
 ---
 
 ## Nocros, God of the Deep
@@ -84,8 +143,27 @@ Domains:
 - underground
 - secrets
 
+### Nesus, God of Umbra
+Aspect of Nocros
+
+Domains:
+- Night
+- Secrets
+- ???
+
 ---
 
-### Vrij d̶̝̭̾̃̏̄͋̆̀̂̋͌̚͠s̷̻͇͉͙̜͍͎̗̱̣̹͈̥̝̋͌͐̍͗͠͠͝a̸̼̬͖̮̩͋̅̈́̅́̃͆w̶̨̲̲͕̣̹͇͙̙̄̈́͆̋́͆̈̔̔͆͘͝ͅ ̸̳͓̩̮̜̦͓̋̂̎̔̈́̿͘͜d̴̨̢̛̮͓̗̠̦͔͒̈́̔̑͘͘ͅŵ̷̨̢̨͕̦̠͍̼̣̬͎̰̅̌̾͊̌͋̕͝͝ä̵̝̠̤̥́̈̑͊͌͂̀̈́f̸̧̨͕͓̮̬̝͎͙̖͓͍͉̲͋̐̄̎͘͜͠͝w̶͈̓͌͐̊̎͊̾͛͝͠
+### V̴̧̧̛̗͉̻̩̥̅ͨ̂͆̂̿ͧ͗̌ͤ͐̀͌̐̿̊ͦ͞͞ṛ̡̧͉̤͍̭͈̣̮́̓ͪ͊ͤ̏̎̍̒ͥ̾̆̐͂̂̈̏̕͘͠͞͡ͅi_̴̣̪͖̘͔̥̜̮̪̒ͧ̿̑j̮̞̙͎̋͆͋͆ͮ̋͗̓̃̚͠ th̻̬̜̼̘͑ͥͥ͝ê̺̼̹̤͍̺̬̘̹͊̊ͨ̂͐ͣ̂̓̓ͨ̂̍̎ͤ̔̇̚̕͢͜͠͞ g̸̨̨̛͙̲͔͙̻̻̠͕̼̞̱̦͖̮̲͍̽͛ͬ̐̓͐̎̏͗̽͐͜o̡͙͈̟̺̹̠̒̍ͧ̍̆͢͝d̜̘̐_͎͎͖̋̓_̴̢͈̭̱̩̦̞ͨͮ̄ͣͯͦ̌ͩ̇ ọ̴̢̡̡͙͓ͭ̍͆ͦ̄ͥ͛̃̚̕͟͠ͅf̧͉̠̪̰̣͔̯͈͕̱̞̭͓͈̯͕̍̆̀͑̽ͪ̐̈́̽ͩ͋͒ͬͫͤ̂͘͜ͅͅ Ḛ̡̡͕͓̠̟ͫͮ͑ͧͤ̽͝_̴̋̏̓̍̉̍̈́͢͢͞v̷̷̵̡̨̨̜̦̭͎̹̫̠̥̤͈̪̜̲̟͔͇̓̄ͧͮͯ̐̋̏̍́̔̒̌͊̀̋͘͢͠è̶̤̥̼̙̇̚͟͟r̸̨̭͇̟͓̰̺̰̘̞̖̦͈̈̽̇̑ͭ͑̿̆̄͐̄̔ͮ̓̽́̎͐̑ͬ̕̕̕͟͟͜͡͝͝f̵̶̡̛͖͎̱̩̔͑ͩ̊́ͭ̚͜r̶̢̨̢̤̫̗̲̭͙͈̖̗̠̦͍̘̻͓͉̫͇͋̀̐̍͂ͥ́͗̍ͣ͑̊̇͂ͤͥͣ̇̔ͨ͑͘͝ͅǫ̧͕͈̞͈̯͉̻͕̗͊̏ͮͤ̀̔ͫ̉͛̐͒̽̐ͤ̏͢͞s̛̛̞͉͙̮̜̲̭̲͉̖͔̪͇͖̫̑̓̄͂ͭͧ̏ͮ̋ͭ̂̅̎̌͢͟͡͡͝ͅt̟̱̻̝ͦ̿͑͛
+ጎፏክዐዪቹ ልረረ የዪቹህጎዐ፱ነ ጎክነፕዪ፱ርፕጎዐክነ ልክጋ ነፕልፕቹ "ፕⶴጎነ ፕዐክፏ፱ቹ ጎነ ክዐፕ ኡክዐሠክ ፕዐ ፕⶴቹ ጮቹፕልረ ፪ዪልጎክነ"
 
-n̶͍̤̉̎͘f̵̧̡̡̤͙͔͚̪̎̾̇̀̒̒̈͂͛̈́͒̎̽̌̚l̶̨͓̘̩̗̹̫̙͎̙̘̳̖̬̲̓̅"̴̡͉̣̤͎̯̱̝̲̞̩̳̓͗͂͠Ṛ̶̢̞̖͎͎̻͖͇̎̀͛N̵̨̲̯͗̓̂̌̉͆͗̕r̵̯̖͔̠̫̳̃̔̉̾̚̚͝1̸̡̠̻͔̟̥͈̮͉̬̍͝ͅ2̸̳̾͋͆́̆̐ȩ̶̡͚̤̞̳͍̺̦̄̔̀̂̄̆̈́͝͠h̷͕̘́̈̈́̀̂͗̀̀̉̿̀̀́͘2̸̢̻̰͙̘̼̩̞̳̲̱͛̔̈́͜͜͜3̷̬̰͈̺̲̬̜̮͔̻͈̾̄͗̋̈́͆̽͑̑̄͘͜1̶̜̱̯͖̤̬́͊̏̄̀͂̾̅̐̿̕͠b̸̡͇̞͈̻̙̟͕̙͉̰͈̎̈́̎̆̒̍͜ͅ5̶̧̯̼̩̜͙̿̈́ř̶̢̨̰̘̯͙̯̞͙͇̝̈́̎̔̚͝%̵͉̳͚̈́"̵͓̫͕̄̔͋͌̀̍͋̓̀̍§̵̤̣͍͖̄̈́̈̅̂͜4̶̛̭͓̲̀͌͌͗̃̐̏͝ͅq̴̧͙̦͇̟͉̀͐̏̿̈́͘2̵̤̆̽
+የልፕዪዐክ ፕዐ ነ፱ጮጮቹዪ ልቻፕቹዪክዐዐክ, ፕⶴቹ ዐክረሃ ፕⶴጎክፏ ልረጎልክል ነፕልዪሠጎቹረጋቹዪ ርዐ፱ረጋ ክቹህቹዪ ፪ቹልፕ.  ፕⶴቹ ዐክረሃ ጎነነ፱ቹ? ሃዐ፱ ጮ፱ነፕ ነፕልክጋ ልረዐክቹ.
+
+ጋዐጮልጎክነ:
+- ርዐረጋ
+- ቹህቹዪቻዪዐነፕ
+- ፱ክጋጎነርዐህቹዪቹጋ
+- ፪፱ዪጎቹጋ
+- ርልህቹነ
+- ነዐረጎፕ፱ጋቹ
+
+

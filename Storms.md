@@ -36,4 +36,8 @@ It is unclear if there is an origin to these storm or why their power seems to b
 ## Manifestations
 In Raphia the storms seem to manifest in a very different way, they are called the iron storms, earning their name from the deadly iron dust they propel throughout the city. 
 
+The storms in Maplehorn manifest as storms of Undeath, channeling necrotic energy.
+
+The storms in the caverns manifest as Ball lightning, reshaping the ground as they pass through the uncanny pathways. 
+
 **_More remains to be uncovered._**

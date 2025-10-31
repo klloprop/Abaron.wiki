@@ -18,4 +18,9 @@ You however know some lesser known variants of the first generation
 - Crossbow class (also a modified servant class, instead of upgrading the bot with armor, stronger engine and stronger joints, these bots have been equipped with a high-capacity internal magazine holding crossbow bolts and a auto-loading repeating crossbow mounted to a shoulder)
 - Stalker class (this bot resembles a large cat, it seems very advanced, you do not know its capabilities)
 
+## Second Generation
+You have already heard rumors of a new metal legion...
+
+What machines must line their ranks?
+
 **_More will be learned here._**

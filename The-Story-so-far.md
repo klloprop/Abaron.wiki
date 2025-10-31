@@ -429,3 +429,18 @@ The party is still locked in combat with Troglodytes. Eventually the group flees
 
 Once in Obsidian the party is met with many curious glances, apparently mortals are indeed a rare sight down here. Kraz, while being a very loud individual, ends up being very useful, introducing the party to Naphim, the shy, protector of the city of Obsidian. Naphim in turn introduces the party to Zeb the king of the hells and at the end of the session the group finds themselves in the office of a obsidian tower, overlooking the black glass cityscape.
 
+## Session 31
+
+- Start in Zebs office
+- Zeb takes everyone to the prisons, Devils are imprisoned here
+- Zeb leaves
+- Naphim leads them through the prison, apparently knowing this place
+- They meet Nazira, Captain of the Burning legions, interrogating a Demon Lord
+- After talking to Nazira she agrees to gather a team and aid the party in their plans, but not before the Demon Lord warns Nailo not to collaborate with the devils. 
+- The Mystic tries to mentally connect with Nailo, but as her magic permeates the room Nazira ends her. 
+- The group leaves the prison and heads back to Obsidian. 
+- They have a few hours to kill before Nazira will be ready.
+- Mask and Noon and Merith have a walk
+- Nailo and Vhaerun and Kraz have a smoke
+- Carmelio and Reverie and Akira and Sasha have a read
+- Reverie enters the SOK but does not reach the her destiny, instead she meets Aliana 

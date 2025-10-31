@@ -111,7 +111,6 @@ The tree itself is hollow and its bark is marked by the tendrils of the lightnin
 
 Oakheart is loctated in the red forest.
 
-
 ## Narthwith
 Narthwith is a village of aritsans, weavers, blacksmiths, herbalists and alchemists.
 
@@ -119,3 +118,6 @@ Very few doors are located on the outside of the ring-like structure with only 1
 
 The speech, lead by the tabaxi Mask, was held here, which lead to the Narthwith massacre. Our heroes could barely escape the automaton onslaught
 
+## Hells
+### Obsidian
+The capital of the devils a city of black obsidian glass, large spires, streets and walkways adorn this beautiful metropolis. It is located on top of a large lava lake.

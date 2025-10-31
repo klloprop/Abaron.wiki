@@ -57,6 +57,19 @@ The only upside is that they do not seem to care or even notice living things, t
 
 Deathwalkers were most recently spotted on the fields in front of Menzoberranzan, foreshadowing mass death of the war between Shadown and Light.
 
+# Caverns
+## Behir
+A **behir** is  a great serpentine monster with twelve legs and electrical breath.
+
+A behir might easily be mistaken for a wingless blue dragon. It has a long, snake like body and could slither on the ground like a snake.
+
+It seems to thrive in the caverns below, making use of the electrical storms that reshape the earth. Additionally it seems to have a similar tendency to its distance relatives, collecting all sorts of treasures. 
+
+## Figments of a Soul
+Soul figments are strange apparitions. Their creation, life and general existence are still a mystery.
+
+They appear in the caverns and seem to look over the souls of the living and the dead. 
+
 # Maplehorn
 The swampy areas in which a powerful witch resides. Storms of undeath appear in this area. 
 ## Wraiths

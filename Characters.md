@@ -221,8 +221,38 @@ Ambassador and socialite, one of the many 'problem solvers' of the dominion.
 
 # The Fey
 
+## "The King"
+Someone offered Aaron a meal. 
+
 ## Faena
 The hunt Incarnate. 
 ![Faena 1](https://github.com/user-attachments/assets/701a723e-78ed-4b5e-bc18-67f31b715c97)
 
 
+# The Hells
+
+## Kraz, Troublemaker
+
+Unemployed Devil and troublemaker of Obsidian. Has somehow ended up with party, doing things waaaaaay above his paygrade. 
+
+## Naphim, The Shy
+Higher Devil that serves as protector of Obsidian. Has once fought alongside Nazira in the Bloodwar.
+
+## Zeb, King of Obsidian
+Archdevil that seems to rule over Obsidian, the city of demons. 
+
+## Urduk, General of the Burning Legions
+General of the Burning Legions, driving force in the Bloodwar.
+Seems to have some connection to **Nailo**.
+
+## Nazira, Captain of the Burning Legions
+Captain of the Burning Legions, serves under Urduk
+
+Has been seen interrogating a Archdemon, a Mystic of the Demons. 
+
+## Temper, Captain of the Burning Legions
+Captain of the Burning Legions, serves under Urduk.
+
+## Anetius Destroyer of the Burning Legions
+
+Few things are known about Anetius.
