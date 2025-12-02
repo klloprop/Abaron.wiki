@@ -49,7 +49,7 @@ Your bastion level increases as you unlock upgrades. It represents the overall p
 - **Astrea** (✓ || X)
 	- Level 5 Wizard
 	- \+ Curiously Cute; Cutely Curious
-	- \- Is a know it all
+	- \- Is a "know it all"
 # Characters in Party (5 NPCs max)
 
 Limitations: Max Level in NPCs cannot exceed 6 x Party level
