@@ -19,7 +19,7 @@ Your bastion level increases as you unlock upgrades. It represents the overall p
 	- \+ healer, buffer, magical damage dealer
 	- \- cannot leave the bastion for longer than one mission
 - **Mala** (✓ Rebuild the Trainings Grounds || X Establish a connection with the hells )
-	- Level 11 Blood Hunter level 3 Barbarian
+	- Level 3 Blood Hunter Level 11 Barbarian
 	- \+ HP Tank, Melee damage dealer
 	- \- Bloodthirsty, may get little lost in battle
 - **Percy** (✓ Training Grounds || X -)
