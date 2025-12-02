@@ -14,33 +14,85 @@ Your bastion level increases as you unlock upgrades. It represents the overall p
 ---
 
 # Stationed Characters
-- Mel (✓ Any Rebuild || X Regional Quarters "We must be comfortable with the floor for a while")
-- Mala (✓ Rebuild the Trainings Grounds || X Establish a connection with the hells )
-- Percy (✓ Training Grounds || X -)
-- Percival (✓ Establish  the Workshops || X -)
-- Xia (✓ Rebuild the Library, Rebuild the Defenses || X -)
-- Arneal (✓ Rebuild the Library "We need more intelligence" || X Rebuild Menzos Glory "A waste of time and effort")
-- Wes (✓ Establish the Workshop, Gardens (Also anything Akira wants) || X Livestock "it make it smelly")
-- Aeron (✓ || X)
-- Astrea (✓ || X)
-- (Kyordal Caulssinn (✓ || X))
+- **Mel** (✓ Any Rebuild || X Regional Quarters "We must be comfortable with the floor for a while")
+	- Level 14 Cleric
+	- + healer, buffer, magical damage dealer
+	- - cannot leave the bastion for longer than one mission
+- **Mala** (✓ Rebuild the Trainings Grounds || X Establish a connection with the hells )
+	- Level 11 Blood Hunter level 3 Barbarian
+	- + HP Tank, Melee damage dealer
+	- - Bloodthirsty, may get little lost in battle
+- **Percy** (✓ Training Grounds || X -)
+	- Level 14 Paladin
+	- + AC Tank, High Burst Damage
+	- - Noble, will not  engage in some activities
+- **Xia** (✓ Rebuild the Library, Rebuild the Defenses || X -)
+	- Level 14 Sorceress
+	- + High social skills and great knowledge of the world
+	- - ???
+- **Percival** (✓ Establish  the Workshops || X -)
+	- Level 12 Wizard; Dean of Technomancy
+	- + Creates little critters, multi purpose
+	- - might get sidetracked and follow his own goals instead of prioritizing the group
+- **Arneal** (✓ Rebuild the Library "We need more intelligence" || X Rebuild Menzos Glory "A waste of time and effort")
+	- Level 5 Monk, Level 3 Fighter
+	- + HP Tank and versatile Melee combatant, can carry 5 people silently, knows people
+	- - Big Burly Bird, might run into old enemies
+- **Wes** (✓ Establish the Workshop, Gardens (Also anything Akira wants) || X Livestock "it make it smelly")
+	- Level 5 Artificer
+	- + Is lovely, genius artificer
+	- - Maybe not the most experienced combatant
+- **Aeron** (✓ || X)
+	- Level 5 Ranger
+	- + 
+	- - Is a little shithead
+- **Astrea** (✓ || X)
+	- Level 5 Wizard
+	- + Curiously Cute; Cutely Curious
+	- - Is a know it all
 # Characters in Party (5 NPCs max)
-- Ivory
-- Mask
-- Nazira
-- Kraz
-- Naphim
-- Merith
-- Vhaerun
+
+Limitations: Max Level in NPCs cannot exceed 6 x Party level
+for example Party level (of individual) = 7 then NPCs level added together cant exceed 42
+- **Ivory**
+	- Level 7 Rogue
+	- + Stabbidy Stab Stab
+	- - not great in social situations
+- **Mask**
+	- Level 7 Bard
+	- + Versatile Supporter
+	- + Sweetheart of all
+	- - ???
+- **Nazira**
+	- Level 10 Flame Devil 
+	- + High single target fire damage and Great Demon Knowledge
+	- - thinks she knows better and is a bit of a loner 
+- **Kraz**
+	- Level 10 Succubus
+	- + Social abilities, shapeshifter, versatile
+	- - weak combatant
+- **Naphim**
+	- Level 10 Bone Devil
+	- + Strong combatant, High AC
+	- - Stands out like a sore thumb, alien physiology, easily intimidated (somehow)
+- **Merith**
+	- Level 8 Ranger, Level 3 Monk
+	- + Former Ivory Dominion General, Sneaky and experienced 
+	- - Will follow her own plan, bad at communication
+- **Vhaerun**
+	- Level 5 Bard Level 2 Rogue
+	- + Master of lies, can spin them, can detect them
+	- - ???
 # Characters MIA
-- Aaron
-- Guldor
-- Tanil
-- Dorchiot
-- Lucius
-- Shuni Twinband
-- Vesper and Pandora
-- Aliana
+- **Aaron**
+- **Guldor**
+- **Tanil**
+- **Dorchiot**
+- **Lucius**
+- **Shuni Twinband**
+- **Vesper and Pandora**
+- **Sasha**
+- **Aliana**
 ---
 # Bastion Abilities
 
@@ -51,7 +103,9 @@ Your bastion level increases as you unlock upgrades. It represents the overall p
 ### Shelter and Research
 - none dispatched  
 ---
-# Bastion Upgrades
+# Bastion Upgrades 
+(Per Downtime you get 1 upgrade per 5 people stationed)
+11 People gets you two upgrades.
 ### Rebuild the Graveyard
 Boosts morale, all the dead need mourning. The community might collapse under the crushing weight otherwise.
 ### Regional Quarters
