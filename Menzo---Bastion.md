@@ -16,8 +16,8 @@ Your bastion level increases as you unlock upgrades. It represents the overall p
 # Stationed Characters
 - **Mel** (✓ Any Rebuild || X Regional Quarters "We must be comfortable with the floor for a while")
 	- Level 14 Cleric
-	- + healer, buffer, magical damage dealer
-	- - cannot leave the bastion for longer than one mission
+	- \+ healer, buffer, magical damage dealer
+	- /- cannot leave the bastion for longer than one mission
 - **Mala** (✓ Rebuild the Trainings Grounds || X Establish a connection with the hells )
 	- Level 11 Blood Hunter level 3 Barbarian
 	- + HP Tank, Melee damage dealer
