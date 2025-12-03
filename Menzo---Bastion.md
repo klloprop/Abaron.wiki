@@ -9,7 +9,7 @@ Your bastion level increases as you unlock upgrades. It represents the overall p
 - Armed Forces: **LOW**, Wounded, numbers replenishing 
 - Defenses: **DAMAGED** 
 - Wealth: **CRIPPLED**
-- Population Happiness: **Unhappy**
+- Population Happiness: **UNHAPPY**
 
 ---
 
