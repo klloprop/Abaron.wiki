@@ -64,15 +64,15 @@ for example Party level (of individual) = 7 then NPCs level added together cant 
 	- \+ Sweetheart of all
 	- \- ???
 - **Nazira**
-	- Level 10 Flame Devil 
+	- Flame Devil 
 	- \+ High single target fire damage and Great Demon Knowledge
 	- \- thinks she knows better and is a bit of a loner 
 - **Kraz**
-	- Level 10 Succubus
+	- Succubus
 	- \+ Social abilities, shapeshifter, versatile
 	- \- weak combatant
 - **Naphim**
-	- Level 10 Bone Devil
+	- Bone Devil
 	- \+ Strong combatant, High AC
 	- \- Stands out like a sore thumb, alien physiology, easily intimidated (somehow)
 - **Merith**
