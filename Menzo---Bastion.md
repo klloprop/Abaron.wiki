@@ -102,27 +102,49 @@ for example Party level (of individual) = 7 then NPCs level added together cant 
 - none dispatched
 ### Shelter and Research
 - none dispatched  
+___
+
+# Bastion Facilities
+## Infrastructure: Field Hospitals (Level 1)
+Can heal any person within a month of treatment.
+Cannot cure curses.
+The primordial mages powers are split between summoning food for the starving and healing the wounded.
+
+Upgraded via rebuilding infrastructure.
+## Shadowguard (Level 1)
+Trained elite warriors of Menzo are available to you. If excess warriors are available, these can be send as a supporting element on expeditions (A expeditions needs to be lead by a Hero).
+
+Upgraded via Training ground.
+
 ---
 # Bastion Upgrades 
-(Per Downtime you get 1 upgrade per 5 people stationed)
-11 People gets you two upgrades.
-### Rebuild the Graveyard
+(You have a number of upgrade slots depending on the amount of people stationed. Every 5 people stationed grant 1 upgrade slot.)
+For example: 11 People gets you two upgrade Slots
+
+Upgrades cost only time, unless otherwise indicated.
+
+Upgrades will grant further benefits
+### Rebuild the Graveyard (Level 0 -> 1); (3 days)
 Boosts morale, all the dead need mourning. The community might collapse under the crushing weight otherwise.
-### Regional Quarters
+### Regional Quarters (Level 0 -> 1); (1 week)
 Quarters created to provide a comfortable environment based on the visitors place of origin. 
-### Livestock/Gardens
+### Livestock/Gardens (Level 0 -> 1); (3 days)
 Grow rare materials plants and minerals here and possibly create income
-### Rebuild the Defenses
+### Rebuild the Defenses (Level 0 -> 1); (1 week)
 Some security ought to be good right?
-### Rebuild the Markets
+### Rebuild the Markets (Level 0 -> 1); (1 week)
 Start Generating passive income!
-### Rebuild Menzos Glory
+### Rebuild Menzos Glory (Level 0 -> 1); (2 weeks)
 Attract new people and experts to Menzo! Will unlock further Upgrades.
-### Rebuild the Library
+### Rebuild Vital Infrastructure (Level 1 -> 2); (1 week)
+We need trade routes and hospitals! Increases civilian happiness.
+### Natural Ressources: Hot Springs (Level 0 -> 1); (2 weeks)
+Tap into the natural heat that is bubbeling up from below! Increase citizen happiness. 
+### Rebuild the Library (Level 0 -> 1); (2 weeks)
 Somebody needs to organize this lore.
-### Rebuild the Training grounds
+### Rebuild the Training grounds (Shadowguard Level 1 -> 2); (2 weeks)
 With the war just starting we need a strong army.
-### Establish the Workshops
+### Establish the Workshops (Level 0 -> 1); (1 week)
 Magical? Mechanical? This thing got it!
-### Establish A connection with the hells
+### Establish A connection with the hells (Level 0 -> 1); (3 weeks)
 Maybe we can be friends?
