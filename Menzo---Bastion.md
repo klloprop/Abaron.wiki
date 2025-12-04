@@ -112,7 +112,7 @@ The primordial mages powers are split between summoning food for the starving an
 
 Upgraded via rebuilding infrastructure.
 ## Shadowguard (Level 1)
-Trained elite warriors of Menzo are available to you. If excess warriors are available, these can be send as a supporting element on expeditions (A expeditions needs to be lead by a Hero).
+Trained elite warriors of Menzo are available to you. If excess warriors are available, these can be send as a supporting element on expeditions (A expedition needs to be lead by a Hero).
 
 Upgraded via Training ground.
 
