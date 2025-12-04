@@ -44,7 +44,7 @@ ___
 
 **Level 8 Sorcerer**
 
-\+ : Peaceful and diplomatic / powerful versatile spellcaster (dps/buffer/healer)
+\+ : Peaceful and diplomatic / powerful versatile spellcaster (dps/buffer/healer) <br>
 \- : Stands out alot, can die easily and explode at your face
 
 **Quarters preferences:** "The quiet of the night with the peaceful rustling of a fireplace. This with a good book will sooth many aches"
@@ -67,7 +67,7 @@ ___
 
 **Level 8 Sorcerer**
 
-\+ Versatile, offensive spellcasting; calculated
+\+ Versatile, offensive spellcasting; calculated <br>
 \- Low AC, Prone to self doubt and becoming overwhelmed
 
 **Likes:** 
