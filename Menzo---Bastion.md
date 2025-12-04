@@ -96,6 +96,8 @@ for example Party level (of individual) = 7 then NPCs level added together cant 
 ---
 # Bastion Abilities
 
+Characters send on an expidition do not count as stationed, even if they are physically present in Menzo.
+
 ### Send Character on Expedition (Gather, Capture, Politics)
 - none dispatched
 ### Create Objects
