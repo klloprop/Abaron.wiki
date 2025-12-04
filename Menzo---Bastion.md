@@ -20,7 +20,7 @@ ___
 
 **Level 8 Artificer**
 
-\+ : support unit to buff nearby allies, bonuses to upgrading buildings and doing repairs
+\+ : support unit to buff nearby allies, bonuses to upgrading buildings and doing repairs <br>
 \- : weak on his own with low health and limited damage, prone to insanity
 
 **Quarters preferences:** "I am not picky, I will reside wherever there is space. Though a desk would be appreciated"
