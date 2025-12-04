@@ -11,8 +11,76 @@ Your bastion level increases as you unlock upgrades. It represents the overall p
 - Wealth: **CRIPPLED**
 - Population Happiness: **UNHAPPY**
 
+___
 ---
+# Player Characters
 
+## Arkus 
+(✓ Rebuilding the workshop ("Progress comes in many forms, but stagnation leads to certain death"  || X None "Nothing is truly hopeless, merely an invitation to create hope" )
+
+**Level 8 Artificer**
+
+\+ : support unit to buff nearby allies, bonuses to upgrading buildings and doing repairs
+\- : weak on his own with low health and limited damage, prone to insanity
+
+**Quarters preferences:** "I am not picky, I will reside wherever there is space. Though a desk would be appreciated"
+
+**Likes:** 
+- Library
+- Vital Infrastructure
+- Defenses
+"What a curious place, perhaps if my brother's health improves he'd like to see it, though I wonder... 
+Sorry, if you'll forgive me I must get to work"
+
+**Dislike:** 
+- Graveyard
+- \[redacted]
+- ?
+
+("It's fascinating how people live so long without a true sky")
+___
+## Carmelio
+(✓ Rebuilding the library - Regional quarters ("Knowledge is power but also keeping the morale high is how we'll get through"  || X None "I trust in the other's choice" )
+
+**Level 8 Sorcerer**
+
+\+ : Peaceful and diplomatic / powerful versatile spellcaster (dps/buffer/healer)
+\- : Stands out alot, can die easily and explode at your face
+
+**Quarters preferences:** "The quiet of the night with the peaceful rustling of a fireplace. This with a good book will sooth many aches"
+
+**Likes:** 
+- Library
+- Gardens
+- Market
+"The culture here is fascinating, the fauna and flora is so diverse, oh and they have so many new books to browse through!"
+
+**Dislike:** 
+- Training ground
+- Workshop
+- Graveyard
+
+("I'm growing tired of having to upgrade, fight and watch people die...")
+___
+## Nailo 
+(✓ Rebuilding the graveyard - Vital infrastructure; "The people have suffered enough, let them have peace now"  || X None; "All work done in the interest of the people is good work")
+
+**Level 8 Sorcerer**
+
+\+ Versatile, offensive spellcasting; calculated
+\- Low AC, Prone to self doubt and becoming overwhelmed
+
+**Likes:** 
+- Library
+- Workshops
+- Market
+"A place filled with memories, surrounded by people who hold little affection for me, crown prince or not. No matter, their safety is my priority"
+
+**Dislikes:**
+- Crossroads
+"Perhaps one of the only places the sun above touches frequently, yet in the depths of my mind, it is filled with nothing but darkness"
+___
+___
 # Stationed Characters
 - **Mel** (✓ Any Rebuild || X Regional Quarters "We must be comfortable with the floor for a while")
 	- Level 14 Cleric
@@ -83,6 +151,7 @@ for example Party level (of individual) = 7 then NPCs level added together cant 
 	- Level 5 Bard Level 2 Rogue
 	- \+ Master of lies, can spin them, can detect them
 	- \- ???
+
 # Characters MIA
 - **Aaron**
 - **Guldor**
@@ -93,6 +162,7 @@ for example Party level (of individual) = 7 then NPCs level added together cant 
 - **Vesper and Pandora**
 - **Sasha**
 - **Aliana**
+___
 ---
 # Bastion Abilities
 
@@ -105,7 +175,7 @@ Characters send on an expidition do not count as stationed, even if they are phy
 ### Shelter and Research
 - none dispatched  
 ___
-
+___
 # Bastion Facilities
 ## Infrastructure: Field Hospitals (Level 1)
 Can heal any person within a month of treatment.
@@ -119,6 +189,7 @@ Trained elite warriors of Menzo are available to you. If excess warriors are ava
 Upgraded via Training ground.
 
 ---
+___
 # Bastion Upgrades 
 (You have a number of upgrade slots depending on the amount of people stationed. Every 5 people stationed grant 1 upgrade slot.)
 For example: 11 People gets you two upgrade Slots
