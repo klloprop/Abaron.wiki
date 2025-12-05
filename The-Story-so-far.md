@@ -460,3 +460,7 @@ Once in Obsidian the party is met with many curious glances, apparently mortals 
 - Fight ensues
 	- Temper attacks nailo
 	- Naphim, Kraz, Ivory, Mask, Vhae
+## Session 34
+- Aliana Carm
+- Reve Book Aaron
+- Menzo Hallorn fight
