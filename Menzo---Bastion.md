@@ -164,16 +164,21 @@ for example Party level (of individual) = 7 then NPCs level added together cant 
 - **Aliana**
 ___
 ---
+
 # Bastion Abilities
 
 Characters send on an expidition do not count as stationed, even if they are physically present in Menzo.
 
-### Send Character on Expedition (Gather, Capture, Politics)
+### Send Character on Expedition (Gather, Capture, Politics); (Time: depends on task)
 - none dispatched
-### Create Objects
+### Create Objects (Time: depends on task)
 - none dispatched
-### Shelter and Research
+### Shelter and Research (Time: depends on task)
 - none dispatched  
+### (UNLOCKED BY TRAINING GROUNDS LEVEL 1) Train Character (Time: 2 days * current level)
+The Hero levels up by 1 level, cannot exceed the partys current level.
+
+Optional: you may choose to reskill the class levels and choose new classes for the upgrade (I can handle the nitty gritty)
 ___
 ___
 # Bastion Facilities
@@ -229,7 +234,7 @@ Upgrades happen in the background as time passes in the world.
 However the party might have downtimes in Penumbra in this case we follow this structure.
 
 ```Note: Heroes are all characters listed in the Bastion overview.``` 
-1. Choose upgrades for the Menzo.
+1. Choose upgrades for Menzo.
 2. Choose which hero (if anyone) leads which upgrade.
 	- Heroes can optionally lead upgrades, which consume the majority of the downtime for the upgrades duration. In return the Hero who led the upgrade may describe the result and possible get a small bonus upgrade flavored by their description.
 3. Round of Actions: Every PC decides how to spend their downtime (travel, activities etc.)
