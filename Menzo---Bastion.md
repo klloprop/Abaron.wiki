@@ -165,7 +165,7 @@ for example Party level (of individual) = 7 then NPCs level added together cant 
 ___
 ---
 
-# Bastion Abilities
+# Bastion Abilities/Expeditions
 
 Characters send on an expidition do not count as stationed, even if they are physically present in Menzo.
 
@@ -234,12 +234,13 @@ Upgrades happen in the background as time passes in the world.
 However the party might have downtimes in Penumbra in this case we follow this structure.
 
 ```Note: Heroes are all characters listed in the Bastion overview.``` 
-1. Choose upgrades for Menzo.
-2. Choose which hero (if anyone) leads which upgrade.
+1. Activate Bastion abilities/choose expeditions.
+2. Choose upgrades for Menzo.
+3. Choose which hero (if anyone) leads which upgrade.
 	- Heroes can optionally lead upgrades, which consume the majority of the downtime for the upgrades duration. In return the Hero who led the upgrade may describe the result and possible get a small bonus upgrade flavored by their description.
-3. Round of Actions: Every PC decides how to spend their downtime (travel, activities etc.)
-4. Whenever a downtime goal or a upgrade goal is completed a short RP scene happens in which everyone (physically present) can join
-5. Choose new upgrades
-6. Choose new downtime activities/update downtime activities
-7. Ask for a short RP scene
-8. Jump to 4
+4. Round of Actions: Every PC decides how to spend their downtime (travel, activities etc.)
+5. Whenever a downtime goal or a upgrade goal is completed a short RP scene happens in which everyone (physically present) can join
+6. Choose new upgrades
+7. Choose new downtime activities/update downtime activities
+8. Ask for a short RP scene
+9. Jump to 5
