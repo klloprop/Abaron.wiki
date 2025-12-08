@@ -79,6 +79,15 @@ ___
 **Dislikes:**
 - Crossroads
 "Perhaps one of the only places the sun above touches frequently, yet in the depths of my mind, it is filled with nothing but darkness"
+
+## Sasha
+TBD
+## Reverie
+TBD
+## Noon
+TBD
+## Akira
+TBD
 ___
 ___
 # Stationed Characters
