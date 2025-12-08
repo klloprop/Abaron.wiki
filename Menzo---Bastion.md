@@ -1,6 +1,6 @@
 Menzo acts as your home base. You can send people here and spend your or their downtime here. 
 This is your safe haven, your workshop and your home. 
-### Bastion Level - **Level 6**
+### Bastion Level - **Level 1**
 
 Your bastion level increases as you unlock upgrades. It represents the overall power and progress of your home base. You might unlock outposts later on that act as mini bastions. 
 
