@@ -85,7 +85,28 @@ ___
 ## Sasha
 TBD
 ## Reverie
-TBD
+(✓ Rebuilding the libery, Rebuild training grounds; “Force takes ground; inteligence keeps it.”  || X None
+
+**Level 8 Cleric of ?̧̟̱͉̀?̶̯̱̑̓̆?̯̹̟̥̔?̵͓͙͖̿̅́ͩ͠͠, God of the Unknown**
+
+⠀\+ Versatile, offensive and defensive caster. High AC. Oracle with access to infinite knowledge.
+⠀\- Can get tunnel vision, will put herself at risk for others. Prone to going mad 
+ 
+
+Quarter peferences: "At the moment I won't ask for commodities I would prefer, as far as I bed, access to book and a quiet space I will be alright" 
+
+**Likes: **
+
+- Library
+- Market
+- Training grounds
+"Might not be my home, but the people closest to me are here. A city, history and a society i know little about, there is also so much to learn"
+
+**Dislikes:**
+
+- Livestock
+"We need them, yes, however i would rather keep myself clean and where my habilidadesare of better use"
+
 ## Noon
 TBD
 ## Akira
