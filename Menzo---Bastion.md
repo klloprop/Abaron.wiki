@@ -207,9 +207,9 @@ Trained elite warriors of Menzo are available to you. If excess warriors are ava
 Upgraded via Training ground.
 
 ## Graveyards (Level 1)
-A monument to the war of light and shadow honors the dead, the dead are resting in their graves below a field flowers.
+A monument to the war of light and shadow honors the dead, who are resting in their graves below a field of flowers.
 
-Another lesser known graveyard, dedicated to the fallen brightstriders sits outside the of Menzos walls. The dead can rest here.
+Another lesser known graveyard, dedicated to the fallen brightstriders sits outside of Menzos walls.
 
 This helps the people cope and come to terms with the horrors. Increases the happiness of the civilization slightly. 
 
