@@ -470,5 +470,6 @@ Once in Obsidian the party is met with many curious glances, apparently mortals 
 - push back brightstriders
 - Mel - Nailo save or abandon the brightstriders dilemma
 - Nailo talk with parents
+- Akira mask mother-daughter convo
 - Carm and Reverie - Percival
 -
