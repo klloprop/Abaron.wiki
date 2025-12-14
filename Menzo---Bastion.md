@@ -90,12 +90,13 @@ TBD
 **Level 8 Cleric of ?̧̟̱͉̀?̶̯̱̑̓̆?̯̹̟̥̔?̵͓͙͖̿̅́ͩ͠͠, God of the Unknown**
 
 ⠀\+ Versatile, offensive and defensive caster. High AC. Oracle with access to infinite knowledge.
+
 ⠀\- Can get tunnel vision, will put herself at risk for others. Prone to going mad 
  
 
 Quarter peferences: "At the moment I won't ask for commodities I would prefer, as far as I bed, access to book and a quiet space I will be alright" 
 
-**Likes: **
+**Likes:**
 
 - Library
 - Market
