@@ -5,11 +5,13 @@ This is your safe haven, your workshop and your home.
 Your bastion level increases as you unlock upgrades. It represents the overall power and progress of your home base. You might unlock outposts later on that act as mini bastions. 
 
 --- 
+### Current day: 5 
+
 ### Menzo Stats:
 - Armed Forces: **LOW**, Wounded, numbers replenishing 
 - Defenses: **DAMAGED** 
 - Wealth: **CRIPPLED**
-- Population Happiness: **UNHAPPY**
+- Population Happiness: **UNHAPPY** (increasing)
 
 ___
 ---
@@ -204,6 +206,13 @@ Trained elite warriors of Menzo are available to you. If excess warriors are ava
 
 Upgraded via Training ground.
 
+## Graveyards (Level 1)
+A monument to the war of light and shadow honors the dead, the dead are resting in their graves below a field flowers.
+
+Another lesser known graveyard, dedicated to the fallen brightstriders sits outside the of Menzos walls. The dead can rest here.
+
+This helps the people cope and come to terms with the horrors. Increases the happiness of the civilization slightly. 
+
 ---
 ___
 # Bastion Upgrades 
@@ -213,8 +222,6 @@ For example: 11 People gets you two upgrade Slots
 Upgrades cost only time, unless otherwise indicated.
 
 Upgrades will grant further benefits
-### Rebuild the Graveyard (Level 0 -> 1); (3 days)
-Boosts morale, all the dead need mourning. The community might collapse under the crushing weight otherwise.
 ### Regional Quarters (Level 0 -> 1); (1 week)
 Quarters created to provide a comfortable environment based on the visitors place of origin. 
 ### Livestock/Gardens (Level 0 -> 1); (3 days)
