@@ -464,3 +464,11 @@ Once in Obsidian the party is met with many curious glances, apparently mortals 
 - Aliana Carm
 - Reve Book Aaron
 - Menzo Hallorn fight
+
+## Session 35
+- Finish hallorn fight
+- push back brightstriders
+- Mel - Nailo save or abandon the brightstriders dilemma
+- Nailo talk with parents
+- Carm and Reverie - Percival
+-
