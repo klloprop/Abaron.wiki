@@ -127,39 +127,41 @@ ___
 	- Level 5 Wizard
 	- \+ Curiously Cute; Cutely Curious
 	- \- Is a "know it all"
-# Characters in Party (5 NPCs max)
-
-Limitations: Max Level in NPCs cannot exceed 6 x Party level
-for example Party level (of individual) = 7 then NPCs level added together cant exceed 42
-- **Ivory**
+- **Ivory** (✓ Generally supports Arkus opinon|| X Mechanical weapons, "some things should be left to theory")
 	- Level 7 Rogue
 	- \+ Stabbidy Stab Stab
 	- \- not great in social situations
-- **Mask**
+- **Mask** (✓ Rebuild menzos glory, "People need distractions"|| X Establish connection with the Hells, "We are too weak to reckon with the consequences")
 	- Level 7 Bard
 	- \+ Versatile Supporter
 	- \+ Sweetheart of all
 	- \- ???
-- **Nazira**
+- **Nazira** (✓ Trainings grounds, "I need to show these mortals some proper techniques"|| X -)
 	- Flame Devil (counts as lvl. 11)
 	- \+ High single target fire damage and Great Demon Knowledge
 	- \- thinks she knows better and is a bit of a loner 
-- **Kraz**
+- **Kraz** (✓ Rebuild menzos Glory, "This city is dreadful"|| X - )
 	- Succubus (counts as lvl. 11)
 	- \+ Social abilities, shapeshifter, versatile
 	- \- weak combatant
-- **Naphim**
+- **Naphim** (✓ Private quarters, "I want some place to just be mine" || X Trainings grounds, "Do we need more death?")
 	- Bone Devil (counts as lvl. 11)
 	- \+ Strong combatant, High AC
 	- \- Stands out like a sore thumb, alien physiology, easily intimidated (somehow)
-- **Merith**
+- **Merith** (✓ Trainings grounds|| X Gardens)
 	- Level 8 Ranger, Level 3 Monk
 	- \+ Former Ivory Dominion General, Sneaky and experienced 
 	- \- Will follow her own plan, bad at communication
-- **Vhaerun**
+- **Vhaerun** (✓ Menzos glory, Whatever Nailo wants|| X -)
 	- Level 5 Bard Level 2 Rogue
 	- \+ Master of lies, can spin them, can detect them
 	- \- ???
+# Characters in Party (5 NPCs max)
+
+Limitations: Max Level in NPCs cannot exceed 6 x Party level
+for example Party level (of individual) = 7 then NPCs level added together cant exceed 42
+
+- None
 
 # Characters MIA
 - **Aaron**
