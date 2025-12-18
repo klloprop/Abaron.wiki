@@ -4,7 +4,7 @@
 Rogueish close friend to Arkus. Silver Tiefling.
 
 ![Pasted image 20250524221158](https://github.com/user-attachments/assets/6354fa50-c5f4-49f6-87b8-a5f2f36ccdcd)
-<img width="1482" height="1482" alt="image" src="https://github.com/user-attachments/assets/c1311a18-c2e6-4942-b1a0-31cc95b1be4b" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/c1311a18-c2e6-4942-b1a0-31cc95b1be4b" />
 
 
 ## Vhaerun 
