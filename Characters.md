@@ -19,7 +19,7 @@ A mysterious drow with some connection to our prince of the Penumbra Nailo.
 
 The Tabaxi that held the speech in Session 1 in Narthwith. Whistleblower of the Starwielder dominion.
 
-<img width="1482" height="1482" alt="image" src="https://github.com/user-attachments/assets/681586d9-ad2b-44cf-880e-06072faec3b0" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/681586d9-ad2b-44cf-880e-06072faec3b0" />
 
 
 ## Arnael Gleamlight
@@ -210,7 +210,7 @@ Has some connection to Faena, the Hunt incarnate.
 
 Temporary Art, Mix the two below
 
-<img width="1482" height="1482" alt="image" src="https://github.com/user-attachments/assets/ae22427f-0b3c-444c-ba2b-15a29c724a2b" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/ae22427f-0b3c-444c-ba2b-15a29c724a2b" />
 ## Dorchiot
 Knight of the Ivory Dominion.
 
