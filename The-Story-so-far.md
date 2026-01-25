@@ -472,4 +472,9 @@ Once in Obsidian the party is met with many curious glances, apparently mortals 
 - Nailo talk with parents
 - Akira mask mother-daughter convo
 - Carm and Reverie - Percival
--
+
+## Session 36-38 
+- Menzo downtime 
+- many things happen
+- Day 1-7
+- 

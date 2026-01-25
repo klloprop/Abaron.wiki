@@ -5,7 +5,7 @@ This is your safe haven, your workshop and your home.
 Your bastion level increases as you unlock upgrades. It represents the overall power and progress of your home base. You might unlock outposts later on that act as mini bastions. 
 
 --- 
-### Current day: 5 
+### Current day: 7 
 
 ### Menzo Stats:
 - Armed Forces: **LOW**, Wounded, numbers replenishing 
@@ -217,23 +217,42 @@ Optional: you may choose to reskill the class levels and choose new classes for 
 ___
 ___
 # Bastion Facilities
-## Infrastructure: Field Hospitals (Level 1)
-Can heal any person within a month of treatment.
-Cannot cure curses.
-The primordial mages powers are split between summoning food for the starving and healing the wounded.
-
-Upgraded via rebuilding infrastructure.
 ## Shadowguard (Level 1)
 Trained elite warriors of Menzo are available to you. If excess warriors are available, these can be send as a supporting element on expeditions (A expedition needs to be lead by a Hero).
 
 Upgraded via Training ground.
 
-## Graveyards (Level 1)
+## Graveyards (Level 1; MAX)
 A monument to the war of light and shadow honors the dead, who are resting in their graves below a field of flowers.
 
 Another lesser known graveyard, dedicated to the fallen brightstriders sits outside of Menzos walls.
 
 This helps the people cope and come to terms with the horrors. Increases the happiness of the civilization slightly. 
+## Vital Infrastructure (Level 1)
+The bastions basic needs are met, chances of riots and revolutions are reduced. Increases population happiness.
+
+Can heal any person within a 2 weeks of treatment.
+Cannot cure curses.
+
+Upgraded via extended infrastructure (Requires Menzo level 2).
+## Hot Springs (CONSTRUCTION; finishes on day 14)
+Increases happiness and wealth.
+
+Enables some fun downtime activities.
+## Training grounds (CONSTRUCTION; finishes on day 14)
+Provides ability TRAIN CHARACTER, upgrades Shadowguard to level 2
+
+
+Percy can train characters here, proficiencies can be obtained here. 
+Nazira might be planning a small tournament...
+## Workshops (CONSTRUCTION; finishes on day 12)
+Enables construction of defensive and offensive weapons and automatons.
+
+Percival Mourningbloom will have the ability to install his newest invention.
+Wes will have the opportunity to work on his newest line of mechanized weapons.
+## Rebuilding the Defenses (Construction; finishes on day 14)
+
+Restores the defenses to "guarded". Small and medium scale attacks can be defended against.
 
 ---
 ___
@@ -254,16 +273,9 @@ Some security ought to be good right?
 Start Generating passive income!
 ### Rebuild Menzos Glory (Level 0 -> 1); (2 weeks)
 Attract new people and experts to Menzo! Will unlock further Upgrades.
-### Rebuild Vital Infrastructure (Level 1 -> 2); (1 week)
-We need trade routes and hospitals! Increases civilian happiness.
-### Natural Ressources: Hot Springs (Level 0 -> 1); (2 weeks)
-Tap into the natural heat that is bubbeling up from below! Increase citizen happiness. 
+Upgrades Menzo to level 2. 
 ### Rebuild the Library (Level 0 -> 1); (2 weeks)
 Somebody needs to organize this lore.
-### Rebuild the Training grounds (Shadowguard Level 1 -> 2); (2 weeks)
-With the war just starting we need a strong army.
-### Establish the Workshops (Level 0 -> 1); (1 week)
-Magical? Mechanical? This thing got it!
 ### Establish A connection with the hells (Level 0 -> 1); (3 weeks)
 Maybe we can be friends?
 

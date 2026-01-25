@@ -95,9 +95,9 @@ _**Secrets await to be learned here.**_
 ## Menzoberranzan
 A city in the Penumbra (underground area) of Abaron.
 
-The Brightstrider Dominion has made attempts to occupy Menzo by means of warfare. This war has been named the war of Shadow and Light. 
+The Brightstrider Dominion has made attempts to occupy Menzo by means of warfare. This war has been named the war of Shadow and Light. After a siege, the shadows stand triumphant.
 
-_**The shadows hold secrets here.**_
+Look for the Menzo Bastion page for more details. 
 
 ## Red Forest
 A place of supersized trees with the namegiving red leaves.
