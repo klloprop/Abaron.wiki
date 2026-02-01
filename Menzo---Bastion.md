@@ -5,7 +5,7 @@ This is your safe haven, your workshop and your home.
 Your bastion level increases as you unlock upgrades. It represents the overall power and progress of your home base. You might unlock outposts later on that act as mini bastions. 
 
 --- 
-### Current day: 7 
+### Current day: 12
 
 ### Menzo Stats:
 - Armed Forces: **LOW**, Wounded, numbers replenishing 
@@ -185,7 +185,11 @@ ___
 Limitations: Max Level in NPCs cannot exceed 6 x Party level
 for example Party level (of individual) = 7 then NPCs level added together cant exceed 42
 
-- None
+- Mala (14, Tank)
+- Nazira (11, Tank)
+- Naphim (11, DPS)
+- Mask (7, Support)
+- Astrea (5, versatile)
 
 # Characters MIA
 - **Aaron**
@@ -245,14 +249,14 @@ Provides ability TRAIN CHARACTER, upgrades Shadowguard to level 2
 
 Percy can train characters here, proficiencies can be obtained here. 
 Nazira might be planning a small tournament...
-## Workshops (CONSTRUCTION; finishes on day 12)
+## Workshops (Level 1)
 Enables construction of defensive and offensive weapons and automatons.
 
-Percival Mourningbloom will have the ability to install his newest invention.
-Wes will have the opportunity to work on his newest line of mechanized weapons.
+Percival Mourningbloom has installed a automaton tracking radar.
+Wes is working on anti-armor weapons. 
 ## Rebuilding the Defenses (Construction; finishes on day 14)
 
-Restores the defenses to "guarded". Small and medium scale attacks can be defended against.
+Restores the defenses to "guarded". Small and medium scale attacks can be automatically defended against.
 
 ---
 ___

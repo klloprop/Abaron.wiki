@@ -477,4 +477,15 @@ Once in Obsidian the party is met with many curious glances, apparently mortals 
 - Menzo downtime 
 - many things happen
 - Day 1-7
-- 
+- arkus-ivory confession
+- Nailo-Vhareun Xia curse signature
+- Fractal metal runes, Natural runes. 
+- Reverie meets aaron again, find scales of giant butterfly wings, confronts aaron 
+	- plan meeting for all three to meet properly
+- Wes Akira fight, About akira not valuing her own life
+
+## Session 39
+- Reverie-Xia Scene
+- Mask Akira talk about enchantment options
+- Mask and Noon "mother" talk
+- Workshops finish
