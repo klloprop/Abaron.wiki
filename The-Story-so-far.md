@@ -473,19 +473,48 @@ Once in Obsidian the party is met with many curious glances, apparently mortals 
 - Akira mask mother-daughter convo
 - Carm and Reverie - Percival
 
-## Session 36-38 
+## Session 36-37 
 - Menzo downtime 
 - many things happen
-- Day 1-7
+- Day 1-7 of downtime
 - arkus-ivory confession
 - Nailo-Vhareun Xia curse signature
-- Fractal metal runes, Natural runes. 
+- Fractal metal runes, Natural runes found on destryoed automatons
 - Reverie meets aaron again, find scales of giant butterfly wings, confronts aaron 
 	- plan meeting for all three to meet properly
 - Wes Akira fight, About akira not valuing her own life
 
-## Session 39
+## Session 38
 - Reverie-Xia Scene
-- Mask Akira talk about enchantment options
-- Mask and Noon "mother" talk
-- Workshops finish
+- Mask Akira talk about enchantment options for pregnancy
+- Mask and Noon talk about the fact that Akira is now calling Mask "mom"
+- Noon and Merith have a sparring duel, which Noon wins, much to the displeasure of Merith
+- Workshops finishes, start of "Lost Whispers" Event
+
+## Session 39
+- Percival carm cold open
+- Noon and Arkus bounty talk
+- The events of the Lost Whispers Event
+- The party finds weird anomalies in the cafe and on the automatons 
+- The party meets a engineer, a human with hyper advanced technology and weaponry
+- The deadly encounter with the engineer is cut short as 3 individuals, clad in armor, arrive and kill the engineer
+- A standoff ensues as the dark knights start inspecting the area
+- the standoff eventually resolves into a very short conflict, as Carmelio casts "Dispel Mages" a spell corrupted by Taeyars chaos
+- Dros, the dark knights necromancer, revives the engineer as a undead servant
+- the necromantic magic interact in unexpected ways with Taeyars own magic and all automatons in the cave jump to life
+- Noon in a hail-mary summons a everfrost blizzard to dispel the anti-magic zone cast by Carmelio
+- A artillery shell explodes collapsing the entire cave, but through quick reaction from all parties everyone survives in the end
+- Even Nazira and Naphim can be resurrected after dying temporarily 
+
+## Session 40 - 42
+- The party returns to Menzo, to treat to their wounded and to reconcile with the near death experience for the newly named "Heroes of Menzo"
+- During this time Pandora and Vesper make a re-appearance, arriving at menzo with two NPCs in tow
+- Clara, Wes brother and therefore Akiras Sister-in-Law is looking for the pair and finally finds them in Menzo
+- Claras bodyguard is a fallen-from-grace Pascal Felipe
+- Nailo and Mala have a conversation about Nailos self-worth issues
+- Arkus and Mel talk about a plan to get Tanyll to a safe place
+- The downtime continues as party members are still recovering from their wounds, but even Nazira is awake once more
+- Noon, Mask, Nazira and Merith have a get together after Nazira wakes up!
+- Noon and Carmelio have a *interesting* interaction in the royal pantry
+- Carmelio and Naphim have a cuddly time, where Carmelio helps Naphim shed
+- Percival agrees to help and build Doc-Oc style legs for Arkus, who lost his legs in the cave incident

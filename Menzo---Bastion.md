@@ -5,13 +5,13 @@ This is your safe haven, your workshop and your home.
 Your bastion level increases as you unlock upgrades. It represents the overall power and progress of your home base. You might unlock outposts later on that act as mini bastions. 
 
 --- 
-### Current day: 12
+### Current day: 14
 
 ### Menzo Stats:
-- Armed Forces: **LOW**, Wounded, numbers replenishing 
-- Defenses: **DAMAGED** 
+- Armed Forces: **Standard** 
+- Defenses: **Standard** 
 - Wealth: **CRIPPLED**
-- Population Happiness: **UNHAPPY** (increasing)
+- Population Happiness: **Grumpy** (increasing)
 
 ___
 ---
@@ -180,6 +180,10 @@ ___
 	- Level 5 Bard Level 2 Rogue
 	- \+ Master of lies, can spin them, can detect them
 	- \- ???
+- Clara (--- Im too new here to have strong opinions ---)
+	- Level 1 Commoner
+	- She is sweet, but not very experienced
+	- strong willed
 # Characters in Party (5 NPCs max)
 
 Limitations: Max Level in NPCs cannot exceed 6 x Party level
@@ -214,14 +218,14 @@ Characters send on an expidition do not count as stationed, even if they are phy
 - none dispatched
 ### Shelter and Research (Time: depends on task)
 - none dispatched  
-### (UNLOCKED BY TRAINING GROUNDS LEVEL 1) Train Character (Time: 2 days * current level)
+### Train Character (Time: 2 days * current level)
 The Hero levels up by 1 level, cannot exceed the partys current level.
 
 Optional: you may choose to reskill the class levels and choose new classes for the upgrade (I can handle the nitty gritty)
 ___
 ___
 # Bastion Facilities
-## Shadowguard (Level 1)
+## Shadowguard (Level 2)
 Trained elite warriors of Menzo are available to you. If excess warriors are available, these can be send as a supporting element on expeditions (A expedition needs to be lead by a Hero).
 
 Upgraded via Training ground.
@@ -239,13 +243,12 @@ Can heal any person within a 2 weeks of treatment.
 Cannot cure curses.
 
 Upgraded via extended infrastructure (Requires Menzo level 2).
-## Hot Springs (CONSTRUCTION; finishes on day 14)
+## Hot Springs (Level 1)
 Increases happiness and wealth.
 
 Enables some fun downtime activities.
-## Training grounds (CONSTRUCTION; finishes on day 14)
-Provides ability TRAIN CHARACTER, upgrades Shadowguard to level 2
-
+## Training grounds (Level 1)
+Provides ability TRAIN CHARACTER
 
 Percy can train characters here, proficiencies can be obtained here. 
 Nazira might be planning a small tournament...
@@ -254,9 +257,26 @@ Enables construction of defensive and offensive weapons and automatons.
 
 Percival Mourningbloom has installed a automaton tracking radar.
 Wes is working on anti-armor weapons. 
-## Rebuilding the Defenses (Construction; finishes on day 14)
+## Defenses (Level 1)
 
 Restores the defenses to "guarded". Small and medium scale attacks can be automatically defended against.
+
+## Markets (Start on day 14; Finishes on day 21)
+Led by Nailo and Vhaerun. Allows Menzo to rebuild trade relation and re-accumulate wealth.
+
+## Livestock/Gardens (Starts on day 14; Finishes on day 17)
+Led by Akira, Wes and Clara.
+
+Grow rare materials plants and minerals here. Keep pets and create a calming atmosphere to de-stress. Keep pets here!
+    
+## Living quarters (Start on day 14; Finishes on day 21)
+Quarters created to provide a comfortable environment based on the visitors place of origin. 
+    
+Led by Noon, Mask and Xia.
+    
+## Library (Start on day 14; Finishes on day 21)
+Led by Reverie, Arneal, Carmelio and Akira.
+Somebody needs to organize this lore.
 
 ---
 ___
@@ -267,19 +287,11 @@ For example: 11 People gets you two upgrade Slots
 Upgrades cost only time, unless otherwise indicated.
 
 Upgrades will grant further benefits
-### Regional Quarters (Level 0 -> 1); (1 week)
-Quarters created to provide a comfortable environment based on the visitors place of origin. 
-### Livestock/Gardens (Level 0 -> 1); (3 days)
-Grow rare materials plants and minerals here and possibly create income
-### Rebuild the Defenses (Level 0 -> 1); (1 week)
-Some security ought to be good right?
-### Rebuild the Markets (Level 0 -> 1); (1 week)
-Start Generating passive income!
+
 ### Rebuild Menzos Glory (Level 0 -> 1); (2 weeks)
 Attract new people and experts to Menzo! Will unlock further Upgrades.
 Upgrades Menzo to level 2. 
-### Rebuild the Library (Level 0 -> 1); (2 weeks)
-Somebody needs to organize this lore.
+
 ### Establish A connection with the hells (Level 0 -> 1); (3 weeks)
 Maybe we can be friends?
 
