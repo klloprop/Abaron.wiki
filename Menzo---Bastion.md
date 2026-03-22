@@ -277,6 +277,10 @@ Led by Noon, Mask and Xia.
 Led by Reverie, Arneal, Carmelio and Akira.
 Somebody needs to organize this lore.
 
+### Rebuild Menzos Glory (Start on day 17; Finishes on day 31)
+Attract new people and experts to Menzo! Will unlock further Upgrades.
+Upgrades Menzo to level 2. 
+
 ---
 ___
 # Bastion Upgrades 
@@ -286,10 +290,6 @@ For example: 11 People gets you two upgrade Slots
 Upgrades cost only time, unless otherwise indicated.
 
 Upgrades will grant further benefits
-
-### Rebuild Menzos Glory (Level 0 -> 1); (2 weeks)
-Attract new people and experts to Menzo! Will unlock further Upgrades.
-Upgrades Menzo to level 2. 
 
 ### Establish A connection with the hells (Level 0 -> 1); (3 weeks)
 Maybe we can be friends?
