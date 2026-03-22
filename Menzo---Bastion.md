@@ -5,7 +5,7 @@ This is your safe haven, your workshop and your home.
 Your bastion level increases as you unlock upgrades. It represents the overall power and progress of your home base. You might unlock outposts later on that act as mini bastions. 
 
 --- 
-### Current day: 14
+### Current day: 17
 
 ### Menzo Stats:
 - Armed Forces: **Standard** 
@@ -264,10 +264,9 @@ Restores the defenses to "guarded". Small and medium scale attacks can be automa
 ## Markets (Start on day 14; Finishes on day 21)
 Led by Nailo and Vhaerun. Allows Menzo to rebuild trade relation and re-accumulate wealth.
 
-## Livestock/Gardens (Starts on day 14; Finishes on day 17)
-Led by Akira, Wes and Clara.
-
-Grow rare materials plants and minerals here. Keep pets and create a calming atmosphere to de-stress. Keep pets here!
+## Livestock/Gardens 
+Minimal food and medicine resources. 
+Grow rare materials, plants or minerals here. Keep pets and create a calming atmosphere to de-stress.
     
 ## Living quarters (Start on day 14; Finishes on day 21)
 Quarters created to provide a comfortable environment based on the visitors place of origin. 
